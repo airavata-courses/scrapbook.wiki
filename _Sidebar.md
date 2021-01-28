@@ -1,16 +1,6 @@
 ### Home
 
 ### Project 1
-<details>
-  <summary>Click to expand!</summary>
-  
-  ```javascript
-    function whatIsLove() {
-      console.log('Baby Don't hurt me. Don't hurt me');
-      return 'No more';
-    }
-  ```
-</details>
 
 ### Project 2
 
@@ -20,6 +10,7 @@
 
 ### Project 5
 
+### Documentation
 
 * User Stories
 * Workflows & UML Diagrams
