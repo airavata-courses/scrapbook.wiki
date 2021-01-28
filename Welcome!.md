@@ -7,3 +7,12 @@ Scrapbook is a micro-service based application to upload, download and share pho
 On a high level...
 
 #### Architecture
+
+
+#### Features & Functionalities
+
+
+#### Microservices
+
+
+#### Reach out
