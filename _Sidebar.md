@@ -1,5 +1,5 @@
 * User Stories
-* Work Flows & UML Diagrams
+* Workflows & UML Diagrams
 * Mockups
 * Microservices
    * Session
