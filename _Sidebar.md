@@ -14,18 +14,23 @@
 
 #### Documentation
 
-* User Stories
-* Workflows & UML Diagrams
-* Mockups
-* Front-end
+* [User Stories](https://github.com/airavata-courses/scrapbook/wiki/User-Stories)
+* [Workflows & UML Diagrams](https://github.com/airavata-courses/scrapbook/wiki/Workflows-and-UML-Diagrams)
+* [Mockups](https://github.com/airavata-courses/scrapbook/wiki/Mockups)
+* [Front-end](https://github.com/airavata-courses/scrapbook/wiki/Frontend)
+* [Gateway](https://github.com/airavata-courses/scrapbook/wiki/_new)
 * Microservices
-   * Session
-   * Image
-   * Classifier
-   * Meta Data Extractor
-   * RBAC
-* APIs
+   * [Session](https://github.com/airavata-courses/scrapbook/wiki/Session-Microservice)
+   * [Image](https://github.com/airavata-courses/scrapbook/wiki/Image-Microservice)
+   * [Classifier](https://github.com/airavata-courses/scrapbook/wiki/Classifier-Microservice)
+   * [Meta Data Extractor](https://github.com/airavata-courses/scrapbook/wiki/Meta-Data-Extractor-Microservice)
+   * [RBAC](https://github.com/airavata-courses/scrapbook/wiki/_new)
 
+***
+
+### Other
+
+* [Meeting Notes](https://github.com/airavata-courses/scrapbook/wiki/Meeting-Notes)
 
 
  
