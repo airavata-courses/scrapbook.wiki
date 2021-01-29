@@ -11,20 +11,18 @@
 #### [Project 5](https://github.com/airavata-courses/scrapbook/wiki/Project-5)
 
 ***
-<details>
-  <summary><strong>Documentation</strong></summary>
 
-  * User Stories
-  * Workflows & UML Diagrams
-  * Mockups
-  * Microservices
+#### Documentation
+
+* User Stories
+* Workflows & UML Diagrams
+* Mockups
+* Microservices
    * Session
    * Image
    * Classifier
    * Meta Data Extractor
    * RBAC
-</details>
-
 
 
  
