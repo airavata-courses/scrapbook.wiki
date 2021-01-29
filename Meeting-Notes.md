@@ -1,3 +1,24 @@
+## Jan 28
+- Define Git workflow
+
+
+**Branches**
+- names: ci, hp, jb
+- main
+   - release
+   - develop
+      - feature/hp/login
+
+**Questions**
+
+For storing images can we use DFS or databases?
+
+For databases, what options do we have? (NoSQL)
+
+
+
+***
+
 ## Jan 26
 **Functionalities**
 - Single/batch upload
