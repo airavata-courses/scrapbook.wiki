@@ -1,1 +1,0 @@
-> Meta Data Extractor Mciroservice
