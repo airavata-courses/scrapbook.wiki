@@ -1,3 +1,13 @@
+## Feb 2
+
+- Research about indexing
+- Discuss on whether img classifier is required
+
+Next deliverables 
+- Napkin, readme - jyoti (feb 4)
+- UML, wiki - chirag (feb 4)
+- updates to the mockups - paul (feb 5)
+
 ## Jan 28
 - Define Git workflow
 
