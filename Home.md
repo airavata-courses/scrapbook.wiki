@@ -4,7 +4,7 @@ It's a micro-service based application to upload, download and share pictures, m
 
 
 #### How does it work? 
-> On a high level, napkin diagram
+![](https://github.com/airavata-courses/scrapbook/blob/develop/diagrams/NapkinDiagram.png)
 
 
 #### The Design
