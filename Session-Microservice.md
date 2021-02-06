@@ -1,1 +1,1 @@
-> Information about session microservice
+The Session Microservice would be used in primarily maintaining user request logs along with login data to maintain and update timeout values.
