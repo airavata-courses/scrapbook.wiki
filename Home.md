@@ -15,7 +15,7 @@ Client Frontend Frameworks: Angular 11, Typescript
 
 Client Backend Frameworks: SpringBoot (Java 11)
 
-Microservices: Java, Python, Go
+Microservices built in: Java, Python, Go
 
 Containerization Platform: Google Kubernetes Engine
 
@@ -25,15 +25,18 @@ Databases: MongoDB
 
 Cloud/blob storage: Google Drive/OneDrive 
 
-APIs: RestFul 
+APIs: RestFul APIs
 
 ![The architecture](https://raw.githubusercontent.com/airavata-courses/scrapbook/feat/hp/mockups/diagrams/architecture.png)
 
 
 ### What can it do?
-> Features and functionalities 
+
+It can be viewed as a robust and highly scalable cloud-native solution to share images among researchers, with a variety of features like RBAC, live access notifications, user dashboards with activity metrics, bulk uploads/downloads to name a few.  
+
 With the help of the application and researcher/user would be able to:
 >Insert User Stories 
+
 ### Reach out
 
 
