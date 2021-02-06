@@ -1,3 +1,8 @@
+## Assets
+
+### Primary Banner
+
+
 ## Landing Page
 ![Login](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Landing%20Page/Lading.png)
 
