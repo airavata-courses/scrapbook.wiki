@@ -2,6 +2,19 @@
 
 ### Primary Banner
 
+| Primary       |   ![](https://github.com/airavata-courses/scrapbook/blob/develop/assets/banners/banner_primary.png)    | 
+| -------------- | -------------- |
+| **Light** |  ![](https://github.com/airavata-courses/scrapbook/blob/develop/assets/banners/banner_light.png) |
+|  **Dark** | ![](https://github.com/airavata-courses/scrapbook/blob/develop/assets/banners/banner_dark.png)  | 
+
+
+
+## Logos
+
+| Primary       | Dark      | Light |
+| -------------- | -------------- | ----- |
+| ![](https://github.com/airavata-courses/scrapbook/blob/develop/assets/logos/logo_primary.png)   | ![](https://github.com/airavata-courses/scrapbook/blob/develop/assets/logos/logo_dark.png)  | ![](https://github.com/airavata-courses/scrapbook/blob/develop/assets/logos/logo_light.png) | 
+
 
 ## Landing Page
 ![Login](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Landing%20Page/Lading.png)
