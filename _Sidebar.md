@@ -30,6 +30,7 @@
 
 ### Other
 
+* [Git Workflow](https://github.com/airavata-courses/scrapbook/wiki/Git-Workflow)
 * [Meeting Notes](https://github.com/airavata-courses/scrapbook/wiki/Meeting-Notes)
 
 
