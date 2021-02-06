@@ -1,0 +1,1 @@
+The API Gateway would provide authentication and authorization for access control, load balancing, and would act as a layer of security that enables us to build and deploy new microservices without exposing the interface to external clients. 
