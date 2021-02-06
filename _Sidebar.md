@@ -15,7 +15,7 @@
 #### Documentation
 
 * [User Stories](https://github.com/airavata-courses/scrapbook/wiki/User-Stories)
-* [Workflows & UML Diagrams](https://github.com/airavata-courses/scrapbook/wiki/Workflows-and-UML-Diagrams)
+* [Workflows & Use Case Diagram](https://github.com/airavata-courses/scrapbook/wiki/Workflows-and-Use-Case-Diagram)
 * [Mockups](https://github.com/airavata-courses/scrapbook/wiki/Mockups)
 * [Front-end](https://github.com/airavata-courses/scrapbook/wiki/Frontend)
 * [Gateway](https://github.com/airavata-courses/scrapbook/wiki/_new)
