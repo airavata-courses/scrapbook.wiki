@@ -1,1 +1,3 @@
-> Frontend Structure
+- Angular 11
+- TypeSscript
+- NGXS State Manager
