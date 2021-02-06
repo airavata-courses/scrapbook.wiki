@@ -63,3 +63,55 @@ This is the page that the user will see once they click on an album they have ac
 
    ![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Album/Public%20Album.png)
 
+## Notifications
+
+By clicking on the bell icon on top, there will be a popup that will list all activities like photo downloads, uploads etc.
+
+![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Notification%20%26%20Access%20Req/Notifications.png)
+
+## Access Request
+
+By clicking on the + profile icon on top, there will be a popup that will list all the requests that have been sent to you.
+
+![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Notification%20%26%20Access%20Req/Access%20Requests.png)
+
+
+## Profile
+
+By clicking on your icon, there will be a popup to show your profile data. The user can change their photo and name. They can also go to the dashboard and logout.
+
+![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Profile/Profile.png)
+
+## Search box
+
+1. Search box in all album view
+
+   ![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Search/Search%20Box%20All%20View.png)
+
+2. Search box in single album (images) view
+   
+   ![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Search/Search%20Box%20Album%20View.png)
+
+## Upload Photo Process
+
+1. Drag or drop images
+   
+   ![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Upload/Upload%201.png)
+
+2. Once the images are done uploading
+
+   ![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Upload/Upload%202.png)
+
+3. Select an existing album or make an album. If the user makes an album, they can choose if its public or private. Default is public.
+
+   ![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Upload/Upload%203.png)
+
+4. Options for album access
+   
+   ![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Upload/Upload%204.png)
+
+5. Lastly to finalize. Here the user can add collaborators, or remove images before they're stored on the database.
+
+   ![](https://github.com/airavata-courses/scrapbook/blob/develop/mockups/Upload/Upload%205.png)
+
+
