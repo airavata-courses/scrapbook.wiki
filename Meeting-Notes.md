@@ -1,3 +1,34 @@
+## Feb 7
+
+- Discuss APIs needed 
+
+#### Image Micro-service (Java) - Saturday (Jyoti)
+- GET: all albums
+- GET: album/id?page=1 (20)
+- POST: create and update album
+   - Create Album: either pass id of album OR pass (name of album, access type) if its a new album
+   - Update album: pass ID
+   - return album
+
+- POST/PUT: update image -> return new image
+
+
+- DELETE: image and album (active: true/false)
+
+
+#### Gateway (Java) - Tuesday Evening (Chirag)
+
+#### User Service (Node) - Saturday (Paul)
+
+#### Session Service (Python, Flask) - Saturday (Chirag)
+
+- Upload -> google drive -> mongodb -> meta data extractor -> mongodb -> user
+                                    -> classifier -> mongodb
+
+Client -> google -> get the JWT -> gateway -> **session service** -> return to gateway -> **user service** -> see if user exists -> (if yes return user details) if not return false -> (if user is returned, go to home page) else (go to setup new account page)
+
+
+
 ## Feb 2
 
 - Research about indexing
