@@ -2,11 +2,10 @@
 
 This service handles all data that concerns the user. Stores the user's email id, name and photo url. This service is actively involved in logging the user in.
 
-**Framework**: NodeJS (with ExpressJS)
-**Language**: JavaScript
-**Database**: MongoDB (with Mongoose)
-
-**Dev server**: `http://localhost:5000`
+- **Framework**: NodeJS (with ExpressJS)
+- **Language**: JavaScript
+- **Database**: MongoDB (with Mongoose)
+- **Dev server**: `http://localhost:5000`
 
 #### APIs
 
