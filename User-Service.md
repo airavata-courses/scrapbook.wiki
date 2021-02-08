@@ -1,1 +1,15 @@
-> User Service
+## User Service
+
+This service handles all data that concerns the user. Stores the user's email id, name and photo url. This service is actively involved in logging the user in.
+
+**Framework**: NodeJS (with ExpressJS)
+**Language**: JavaScript
+**Database**: MongoDB (with Mongoose)
+
+**Dev server**: `http://localhost:5000`
+
+#### APIs
+
+| Method | Route | Description | Response Status | Response Data
+| --- | --- | --- | --- | --- |
+| POST | `/users/login` | Find or adds the database, and returns the user that is used to login. | `200` (if user exists), `201` (if new user has been added), `400` (bad request)| User Object, Error Object |
