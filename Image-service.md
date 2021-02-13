@@ -1,4 +1,4 @@
-## User Service
+## Image Service
 
 This service is resposible for handling Image related data and APIs.
 This service interacts will Google drive for uploading and downloading images using scrapbook's service account. It maintain image data in MongoDB.
