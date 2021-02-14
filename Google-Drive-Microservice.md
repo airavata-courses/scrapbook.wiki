@@ -14,7 +14,7 @@ Technologies used:
 
 |Method|URL|Description|Request Body|Request param|Response Status|Response Body|
 | ------------- | ------------- |---------------|----------|--------|-------|----|
-| POST| album/{name}|-|key: user, value as userId| Create an album on google drive with given name <Path vaiable>| 201: if album is created else 500 | Object Album|
+| POST| album/{name}|Create an album on google drive with given name <Path vaiable>|-|key: user, value as userId| 201: if album is created else 500 | Object Album|
 
 
 
