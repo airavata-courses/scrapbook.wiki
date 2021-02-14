@@ -8,7 +8,7 @@ Technologies used:
 - **Database**: Google Drive APIs for storing image
 - **Dev server**: `http://localhost:9090`
 
-## Refer to follwoing Swagger UI API doumentation
+## Refer to the following Swagger UI API documentation
 
 http://localhost:9090/swagger-ui/#/
 
