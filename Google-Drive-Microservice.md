@@ -25,7 +25,7 @@ Technologies used:
 
 |Method|URL|Description|Request Body|Request param|Response status| Response Body|
 | ------------- | ------------- |---------------|----------|--------|-------|---|
-|POST|image/upload| upload image to google drive and maintain information in MongoDb| - |user:<userID>, file:<Upload file>| 201: if file was uploaded| Image Object|
+|POST|image/upload| upload image to google drive and maintain information in MongoDb| - |"user":"<userID>", "file":"<Upload file>"| 201: if file was uploaded| Image Object|
 
 
 
