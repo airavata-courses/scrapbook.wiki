@@ -10,16 +10,23 @@ Technologies used:
 
 ## APIs
 
-# APIs related to Album
+## APIs related to Album
 
 |Method|URL|Description|Request Body|Request param|Response Status|Response Body|
 | ------------- | ------------- |---------------|----------|--------|-------|----|
 | POST| album/{name}|Create an album on google drive with given name <Path vaiable>|-|key: user, value as userId| 201: if album is created else 500 | Object Album|
+|
 
 
 
 
-# APIs related to Image
 
-|Method|URL|Description|Response Status|Request Body|Response Body|
-| ------------- | ------------- |---------------|----------|--------|-------|
+## APIs related to Image
+
+|Method|URL|Description|Request Body|Request param|Response status| Response Body|
+| ------------- | ------------- |---------------|----------|--------|-------|---|
+|POST|image/upload| upload image to google drive and maintain information in MongoDb| - |user:<userID>, file:<Upload file>| 201: if file was uploaded| Image Object|
+
+
+
+
