@@ -22,7 +22,7 @@
 * Microservices
    * [Session](https://github.com/airavata-courses/scrapbook/wiki/Session-Microservice)
    * [Image Service](https://github.com/airavata-courses/scrapbook/wiki/Image-Microservice)
-   * [Google Drive Service](https://github.com/airavata-courses/scrapbook/wiki/Image-Microservice)
+   * [Google Drive Service](https://github.com/airavata-courses/scrapbook/wiki/Google-Drive-Microservice)
    * [User Service](https://github.com/airavata-courses/scrapbook/wiki/User-Service)
    * [Classifier](https://github.com/airavata-courses/scrapbook/wiki/Classifier-Microservice)
    * [Meta Data Extractor](https://github.com/airavata-courses/scrapbook/wiki/Meta-Data-Extractor-Microservice)
