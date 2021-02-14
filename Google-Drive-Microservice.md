@@ -7,3 +7,8 @@ Technologies used:
 - **Language**: Java (15)
 - **Database**: Google Drive APIs for storing image
 - **Dev server**: `http://localhost:9090`
+
+## APIs
+
+|Method|URL|Description|Response Status|Request Body|Response Body|
+| ------------- | ------------- |---------------|----------|--------|-------|---------|
