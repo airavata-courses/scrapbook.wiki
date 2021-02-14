@@ -3,7 +3,7 @@
 This microservice is responsible for interacting with Google Drive. It exposes APIs for upload/download images, create album.
 
 Technologies used:
-* Java 15
-* SprinBoot
-* RESTful APIs
-* GoogleDrive APIs
+- **Framework**: SpringBoot
+- **Language**: Java (15)
+- **Database**: Google Drive APIs for storing image
+- **Dev server**: `http://localhost:9090`
