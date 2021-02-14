@@ -8,24 +8,12 @@ Technologies used:
 - **Database**: Google Drive APIs for storing image
 - **Dev server**: `http://localhost:9090`
 
-## APIs
+## Refer to follwoing Swagger UI API doumentation
 
-## APIs related to Album
-
-|Method|URL|Description|Request Body|Request param|Response Status|Response Body|
-| ------------- | ------------- |---------------|----------|--------|-------|----|
-| POST| album/{name}|Create an album on google drive with given name <Path vaiable>|-|key: user, value as userId| 201: if album is created else 500 | Object Album|
-|
+http://localhost:9090/swagger-ui/#/
 
 
 
-
-
-## APIs related to Image
-
-|Method|URL|Description|Request Body|Request param|Response status| Response Body|
-| ------------- | ------------- |---------------|----------|--------|-------|---|
-|POST|image/upload| upload image to google drive and maintain information in MongoDb| - |"user":"<<userID>>", "file":"<<Upload image>>"| 201: if file was uploaded| Image Object|
 
 
 
