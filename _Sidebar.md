@@ -21,7 +21,8 @@
 * [Gateway](https://github.com/airavata-courses/scrapbook/wiki/_new)
 * Microservices
    * [Session](https://github.com/airavata-courses/scrapbook/wiki/Session-Microservice)
-   * [Image](https://github.com/airavata-courses/scrapbook/wiki/Image-Microservice)
+   * [Image Service](https://github.com/airavata-courses/scrapbook/wiki/Image-Microservice)
+   * [Google Drive Service](https://github.com/airavata-courses/scrapbook/wiki/Image-Microservice)
    * [User Service](https://github.com/airavata-courses/scrapbook/wiki/User-Service)
    * [Classifier](https://github.com/airavata-courses/scrapbook/wiki/Classifier-Microservice)
    * [Meta Data Extractor](https://github.com/airavata-courses/scrapbook/wiki/Meta-Data-Extractor-Microservice)
