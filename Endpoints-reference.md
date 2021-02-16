@@ -22,7 +22,7 @@ _QueryParam :_
 
 POST localhost:9090/image/upload/`<albumGoogleDriveId>`
 
-_Path variable_ :  <albumGoogleDriveId>
+_Path variable_ :  `<albumGoogleDriveId>`
 
 _QueryParam :_ 
 "userid" : `<userId>`
