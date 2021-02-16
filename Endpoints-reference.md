@@ -5,11 +5,13 @@
 (call image service, port : 8080 )
 
 POST localhost:8080/album?userid=jyoti
+
 _RequestBody:_ 
 {
 "name":`<abumName>`,
 "description": `<desc>`
 }
+
 _QueryParam :_ 
 "userid" : `<userId>`
 
@@ -19,7 +21,9 @@ _QueryParam :_
 (call googleDriveService PORT: 9090)
 
 POST localhost:9090/image/upload/`<albumGoogleDriveId>`
+
 _Path variable_ :  <albumGoogleDriveId>
+
 _QueryParam :_ 
 "userid" : `<userId>`
 "file": `<attach file>`
@@ -29,11 +33,14 @@ _QueryParam :_
 (call imageService PORT: 8080)
 
 Get all albums for given userId
+
 GET localhost:8080/album?userid=jyoti
+
 _QueryParam :_ 
 "userid" : `<userId>`
 
-Get all active albums
+### Get all active albums
+
 GET localhost:8080/all
 
 ### Get all Images for a particular album
