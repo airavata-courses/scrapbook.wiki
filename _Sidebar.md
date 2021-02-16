@@ -19,6 +19,7 @@
 * [Mockups](https://github.com/airavata-courses/scrapbook/wiki/Mockups)
 * [Front-end](https://github.com/airavata-courses/scrapbook/wiki/Frontend)
 * [Gateway](https://github.com/airavata-courses/scrapbook/wiki/_new)
+* [API Reference] (https://github.com/airavata-courses/scrapbook/wiki/Endpoints-reference)
 * Microservices
    * [Session](https://github.com/airavata-courses/scrapbook/wiki/Session-Microservice)
    * [Image Service](https://github.com/airavata-courses/scrapbook/wiki/Image-Microservice)
