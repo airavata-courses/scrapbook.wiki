@@ -7,6 +7,14 @@ This service handles all data that concerns the user. Stores the user's email id
 - **Database**: MongoDB (with Mongoose)
 - **Dev server**: `http://localhost:5000`
 
+### How To Run
+
+```shell
+$ cd scrapbook-user-service
+$ npm install
+$ npm run dev
+```
+
 #### APIs
 
 | Method | Route | Description | Response Status | Request Obj | Response Obj
