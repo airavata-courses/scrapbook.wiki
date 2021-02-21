@@ -5,7 +5,7 @@ This service handles all data that concerns the user. Stores the user's email id
 - **Framework**: NodeJS (with ExpressJS)
 - **Language**: JavaScript
 - **Database**: MongoDB (with Mongoose)
-- **Dev server**: `http://localhost:5000`
+- **Dev server**: `http://localhost:3000`
 
 ### How To Run
 
