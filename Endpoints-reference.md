@@ -137,3 +137,23 @@ _RequestBody:_
 }
 
 
+### Delete album
+
+(call imageService PORT: 8080)
+
+DELETE localhost:8080/album/`<albumGoogleId>`
+
+_QueryParam :_ 
+"userid" : `<userId>`
+
+
+### Delete all albums for logged in user
+
+(call imageService PORT: 8080)
+
+DELETE localhost:8080/album
+
+_QueryParam :_ 
+"userid" : `<userId>`
+
+
