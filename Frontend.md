@@ -5,7 +5,8 @@
 - NGXS State Manager
 - Bootstrap 
 
-- Post: 4200
+
+Port: 4200
 
 ## How to run
 
