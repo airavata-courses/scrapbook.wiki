@@ -8,6 +8,15 @@ Technologies used:
 - **Database**: Google Drive APIs for storing image
 - **Dev server**: `http://localhost:9090`
 
+## How to run
+
+```shell
+$ cd scrapbook-google-drive-service
+$ mvn clean install
+$ cd target
+$ java -jar -Dspring.profiles.active=local googledrive-service-0.0.1-SNAPSHOT.jar
+```
+
 ## Refer to the following Swagger UI API documentation
 
 http://localhost:9090/swagger-ui/#/
