@@ -4,6 +4,8 @@ The Session Microservice would be used in primarily maintaining user request log
 - Node
 - Redis
 
+Port: 3500
+ 
 ## How to run
 
 ```shell
