@@ -21,6 +21,7 @@
 * [Gateway](https://github.com/airavata-courses/scrapbook/wiki/_new)
 * [API Reference](https://github.com/airavata-courses/scrapbook/wiki/Endpoints-reference)
 * Microservices
+   * [Authentication]()
    * [Session](https://github.com/airavata-courses/scrapbook/wiki/Session-Microservice)
    * [Image Service](https://github.com/airavata-courses/scrapbook/wiki/Image-Microservice)
    * [Google Drive Service](https://github.com/airavata-courses/scrapbook/wiki/Google-Drive-Microservice)
