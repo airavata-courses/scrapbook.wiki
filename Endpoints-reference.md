@@ -56,3 +56,84 @@ GET localhost:8080/album/`<albumGoogleId>`/image
 
 GET localhost:9090/image/`<imageGoogleId>`
 
+
+### Update album <name / description>
+
+(call imageService PORT: 8080)
+
+PUT localhost:8080/album/`<albumGoogleId>`/image
+_QueryParam :_ 
+"userid" : `<userId>`
+
+_RequestBody:_ 
+{
+"name":`<abumName>`,
+"description": `<desc>`
+}
+
+
+### Update image
+
+(call imageService PORT: 8080)
+
+PUT localhost:8080/image/`<imageGoogleId>`/image
+_QueryParam :_ 
+"userid" : `<userId>`
+
+_RequestBody:_ 
+{
+"name":`<imageName>`,
+}
+
+
+### Add a Collaborator to Album
+
+(call imageService PORT: 8080)
+
+PUT localhost:8080/album/`<albumGoogleId>`/collaborator/`<collaboratorid>`
+
+_QueryParam :_ 
+"userid" : `<userId>`
+
+
+### Add multiple Collaborators to Album
+
+(call imageService PORT: 8080)
+
+PUT localhost:8080/album/`<albumGoogleId>`/collaborator
+
+_QueryParam :_ 
+"userid" : `<userId>`
+
+_RequestBody:_ 
+{
+"ids":`<collaborator id list>`,
+}
+
+
+### Remove a Collaborator from Album
+
+(call imageService PORT: 8080)
+
+DELETE localhost:8080/album/`<albumGoogleId>`/collaborator/`<collaboratorid>`
+
+_QueryParam :_ 
+"userid" : `<userId>`
+
+
+
+### Remove multiple Collaborators from Album
+
+(call imageService PORT: 8080)
+
+DELETE localhost:8080/album/`<albumGoogleId>`/collaborator
+
+_QueryParam :_ 
+"userid" : `<userId>`
+
+_RequestBody:_ 
+{
+"ids":`<collaborator id list>`,
+}
+
+
