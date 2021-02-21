@@ -10,6 +10,6 @@
                                   service. All images are being stored in google drive.
     - [scrapbook-gateway-service] () :
     - [scrapbook-session-service](https://github.com/airavata-courses/scrapbook/wiki/Session-Microservice): This service is built using Nodejs. The database of choice is a fast, in-memory store called Redis.
-    - [scrapbook-user-service] () :
+    - [scrapbook-user-service](https://github.com/airavata-courses/scrapbook/wiki/User-Service): The user service is built using Node and MongoDB that stores and retrieves the users.
 4. [PR Reviews](https://github.com/airavata-courses/scrapbook/pulls?q=is%3Apr+is%3Aclosed): It links to the closed PR reviews. 
 
