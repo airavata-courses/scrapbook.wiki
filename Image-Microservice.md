@@ -8,6 +8,15 @@ It maintain image data in MongoDB.
 - **Database**: MongoDB
 - **Dev server**: `http://localhost:8080`
 
+## How to run
+
+```shell
+$ cd scrapbook-image-service
+$ mvn clean install
+$ cd target
+$ java -jar -Dspring.profiles.active=local image-service-0.0.1-SNAPSHOT.jar
+```
+
 ## Refer to the following Swagger UI API documentation
 
 http://localhost:8080/swagger-ui/#/
