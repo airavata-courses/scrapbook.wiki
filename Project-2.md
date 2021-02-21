@@ -1,7 +1,7 @@
 ## Deliverables
 
 1. [Readme](https://github.com/airavata-courses/scrapbook/blob/develop/README.md): The readme file has been updated with commands for all services 
-2. [UI](https://github.com/airavata-courses/scrapbook/wiki/Frontend)
+2. [UI](https://github.com/airavata-courses/scrapbook/wiki/Frontend): For the UI we have built it using Angular with Bootstrap and Material Design. 
 3. [Microservice] We have implemented following microservices :
     - [scrapbook-auth-service] ():
     - [scrapbook-gateway-service] () :
