@@ -3,7 +3,7 @@
 1. [Readme](https://github.com/airavata-courses/scrapbook/blob/develop/README.md): The readme file has been updated with commands for all services 
 2. [UI](https://github.com/airavata-courses/scrapbook/wiki/Frontend): For the UI we have built it using Angular with Bootstrap and Material Design. 
 3. [Microservice] We have implemented following microservices :
-    - [scrapbook-auth-service] ():
+    - [scrapbook-auth-service](https://github.com/airavata-courses/scrapbook/wiki/Authentication-Service): Built using Flask and Python, this service validates the token by using the google api.
     - [scrapbook-gateway-service] () :
     - [scrapbook-googledrive-service] () : This service is responsibe for communicating with google drive. All images are being stored in google drive.
     - [scrapbook-image-service] () : This service is responsibe for atoring album and image information in MongoDB and communicating with google drive 
