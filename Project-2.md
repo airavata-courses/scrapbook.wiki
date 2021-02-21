@@ -5,7 +5,7 @@
 3. [Microservice] We have implemented following microservices :
     - [scrapbook-auth-service](https://github.com/airavata-courses/scrapbook/wiki/Authentication-Service): Built using Flask and Python, this service validates the token by using the google api.
     - [scrapbook-gateway-service] () :
-    - [scrapbook-googledrive-service] () : This service is responsibe for communicating with google drive. All images are being stored in google drive.
+    - [scrapbook-googledrive-service](https://github.com/airavata-courses/scrapbook/wiki/Google-Drive-Microservice) : This service is responsibe for communicating with google drive. All images are being stored in google drive.
     - [scrapbook-image-service] () : This service is responsibe for atoring album and image information in MongoDB and communicating with google drive 
                                   service. All images are being stored in google drive.
     - [scrapbook-gateway-service] () :
