@@ -1,1 +1,15 @@
-> Oops, looks like you're a tad bit early! BUT, circle back in a few weeks and you'll get to see what you're looking for! Happy Coding!
+## Deliverables
+
+1. [Readme](https://github.com/airavata-courses/scrapbook/blob/develop/README.md): The readme file has been updated with commands for all services 
+2. [UI]
+3. [Microservice] We have implemented following microservices :
+    - [scrapbook-auth-service] ():
+    - [scrapbook-gateway-service] () :
+    - [scrapbook-googledrive-service] () : This service is responsibe for communicating with google drive. All images are being stored in google drive.
+    - [scrapbook-image-service] () : This service is responsibe for atoring album and image information in MongoDB and communicating with google drive 
+                                  service. All images are being stored in google drive.
+    - [scrapbook-gateway-service] () :
+    - [scrapbook-session-service] () :
+    - [scrapbook-user-service] () :
+4. [PR Reviews](https://github.com/airavata-courses/scrapbook/pulls?q=is%3Apr+is%3Aclosed): It links to the closed PR reviews. 
+
