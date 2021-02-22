@@ -2,8 +2,8 @@
 
 - Angular 11
 - TypeSscript
-- NGXS
 - NGXS State Manager
+- Angular Material
 - Bootstrap 
 
 
