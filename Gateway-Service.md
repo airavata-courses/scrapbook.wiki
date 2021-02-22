@@ -5,10 +5,17 @@ Dependencies
    * Python
 
 Post: 8081
+
 How to run
 
-$ cd scrapbook-gateway-service
-$ python3 -m env env # creating a virtual environment
-$ source env/bin/activate
-$ pip install -r requirements.txt
-$ python app.py
+```bash
+cd scrapbook-gateway-service
+
+python3 -m env env # creating a virtual environment
+
+source env/bin/activate
+
+pip install -r requirements.txt
+
+python app.py
+```
