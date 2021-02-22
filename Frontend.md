@@ -19,6 +19,8 @@ $ npm install
 $ npm start
 ```
 
+- navigate to `http://localhost:4200` on your browser
+
 ## Current Features
 
 - Log in via Google
@@ -30,4 +32,4 @@ $ npm start
 - Add Collaborators
 - Remove Collaborators
 
-- navigate to `http://localhost:4200` on your browser
+- 
