@@ -18,7 +18,7 @@
 * [Workflows & Use Case Diagram](https://github.com/airavata-courses/scrapbook/wiki/User-Workflows-and-Use-Case-Diagram)
 * [Mockups](https://github.com/airavata-courses/scrapbook/wiki/Mockups)
 * [Front-end](https://github.com/airavata-courses/scrapbook/wiki/Frontend)
-* [Gateway](https://github.com/airavata-courses/scrapbook/wiki/_new)
+* [Gateway](https://github.com/airavata-courses/scrapbook/wiki/Gateway-Service)
 * [API Reference](https://github.com/airavata-courses/scrapbook/wiki/Endpoints-reference)
 * Microservices
    * [Authentication](https://github.com/airavata-courses/scrapbook/wiki/Authentication-Service)
