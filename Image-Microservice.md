@@ -14,7 +14,7 @@ It maintain image data in MongoDB.
 $ cd scrapbook-image-service
 $ mvn clean install
 $ cd target
-$ java -jar -Dspring.profiles.active=local image-service-0.0.1-SNAPSHOT.jar
+$ java -jar -D spring.profiles.active=local image-service-0.0.1-SNAPSHOT.jar
 ```
 
 ## Refer to the following Swagger UI API documentation
