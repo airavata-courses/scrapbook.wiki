@@ -31,5 +31,8 @@ $ npm start
 - Download Image(s)
 - Add Collaborators
 - Remove Collaborators
-
-- 
+- Filtering images by created date, modified date, and various metadata
+- Deleting Image(s)
+- Deleting Album
+- Editing Image
+- Editing Album
