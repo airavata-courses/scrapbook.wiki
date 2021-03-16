@@ -28,7 +28,7 @@
    * [User Service](https://github.com/airavata-courses/scrapbook/wiki/User-Service)
    * [Classifier](https://github.com/airavata-courses/scrapbook/wiki/Classifier-Microservice)
    * [Meta Data Extractor](https://github.com/airavata-courses/scrapbook/wiki/Meta-Data-Extractor-Microservice)
-   * [RBAC](https://github.com/airavata-courses/scrapbook/wiki/_new)
+* [Jenkins](https://github.com/airavata-courses/scrapbook/wiki/Jenkins)
 
 ***
 
