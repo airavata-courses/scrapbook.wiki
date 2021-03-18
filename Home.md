@@ -13,7 +13,7 @@ It's a micro-service based application to upload, download and share pictures. W
 We are developing a full-stack microservice-based application, which supports a variety of different clients including desktop browsers, mobile browsers, and native mobile applications. 
 
 - **Client Frontend Frameworks**: Angular 11, Typescript 
-- **Client Backend Frameworks**: SpringBoot (Java 11)
+- **Client Backend Frameworks**: SpringBoot (Java 15)
 - **Microservices built in**: Java, Python, Go
 - **Containerization Platform**: Google Kubernetes Engine
 - **Messaging Queue**: Apache Kafka
