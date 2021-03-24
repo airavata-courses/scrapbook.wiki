@@ -1,13 +1,15 @@
 ## Set Up Jenkins
 
-### Download Plugins
+- Url: http://149.165.171.239:8080/
+
+### Download Plugins (only for local systems)
 
 1. Go to **Manage Jenkins**
 2. Click on **Manage Plugins**
 3. Search and install [Docker Pipeline](https://plugins.jenkins.io/docker-workflow/) and [NodeJS](https://plugins.jenkins.io/nodejs/)
 4. Restart Jenkins to apply the installed plugins
 
-### Add global configurations
+### Add global configurations (already done on the cloud)
 1. Go to **Manage Jenkins**
 2. Click on **Global Configuration Tool**
 3. Add **Git** installation
