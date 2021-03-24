@@ -27,6 +27,7 @@
 5. Below are the instructions for the **Pipeline** part,
    - Definition: **Pipeline script from SCM**
    - SCM: git
+   - Build Triggers: GitHub hook trigger for GITScm polling
    - Repository URL: https://github.com/airavata-courses/scrapbook
    - Branches to build: */main-UI (or any branch)
    - Script Path: scrapbook-ui/Jenkinsfile (or any service)
