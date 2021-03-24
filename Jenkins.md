@@ -22,12 +22,10 @@
 
 1. New Item
 2. Enter Name and select **Pipeline**
-3. From **Build Triggers** select **Poll SCM**
-4. In Poll SCM enter this value `H/2 * * * *`. This will poll the repository every 2 minutes. Ideally the best way to do it through webhooks, but Jenkins runs locally therefore github won't allow to set that up.
+3. From **Build Triggers** select **GitHub hook trigger for GITScm polling**
 5. Below are the instructions for the **Pipeline** part,
    - Definition: **Pipeline script from SCM**
    - SCM: git
-   - Build Triggers: GitHub hook trigger for GITScm polling
    - Repository URL: https://github.com/airavata-courses/scrapbook
    - Branches to build: */main-UI (or any branch)
    - Script Path: scrapbook-ui/Jenkinsfile (or any service)
