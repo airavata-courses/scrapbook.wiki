@@ -42,14 +42,20 @@ All the micro-services have been containerized using Docker. These images are th
 
 Link - http://149.165.171.239:8080/
 
-We have used Jenkins for our CI/CD that is deployed on a VM on jetstream.  We have also set up a github webhook to automatically trigger builds when a push is made to specific branches. Below are the steps in our jenkins pipeline,
-1. Clone repository - getting the repository from github
-2. Prepare repository - due to our folder structure (with the files being in a sub-directory), we need to process the folders in order to access the files.
-3. Build repository - installing the dependencies using `npm`, `mvn` or `pip`.
-4. Test repository - running the unit tests for the services
-5. Building image - building the docker image using the Dockerfile
-6. Pushing image - pushing the built image to Docker Hub
-7. Deleting local image - cleaning up the local image so that dangling images do not consume space
-8. Deploy on kubernetes - ssh'ing in the kubernetes master node and applying the deployment/service config files to create a pod/service. 
+We have used Jenkins for our CI/CD that is deployed on a VM on jetstream.  We have also set up a github webhook to automatically trigger builds when a push is made to specific branches. Each micro-service has its own Jenkinsfile. Below are the steps in our jenkins pipeline,
+
+1. **Clone repository** - getting the repository from github
+2. **Prepare repository** - due to our folder structure (with the files being in a sub-directory), we need to process the folders in order to access the files.
+3. **Build repository** - installing the dependencies using `npm`, `mvn` or `pip`.
+4. **Test repository** - running the unit tests for the services
+5. **Building image** - building the docker image using the Dockerfile
+6. **Pushing image** - pushing the built image to Docker Hub
+7. **Deleting local image** - cleaning up the local image so that dangling images do not consume space
+8. **Deploy on kubernetes** - ssh'ing in the kubernetes master node and applying the deployment/service config files to create a pod/service. 
 
 ![Jenkins workflow](https://github.com/airavata-courses/scrapbook/blob/main/assets/jenkins-workflow.png)
+
+#### Continuous Deployment
+
+For CD we tried using various plugins on Jenkins for Kubernetes but they were all not compatible with the current version of Jenkins. So we used a plugin called [SSH Agent](https://plugins.jenkins.io/ssh-agent/) to first establish a connection between Jenkins and the Kubernetes cluster and then copying over the config YAML via `scp` and then applying the config so that these pods/services can be deployed on the cloud.
+
