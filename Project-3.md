@@ -67,3 +67,28 @@ For CD we tried using various plugins on Jenkins for Kubernetes but they were al
 Each service has 1-2 unit tests that tests whether the service is up and running. We have tried to keep the unit tests simple, yet effective enough to depict an actual deployment scenario. These unit tests can be found in each of the services. The unit tests need to be passes in order for the services to be deployed. 
 
 
+### Kubernetes
+
+Each service has its on deployment/service config files that are applied on the Kubernetes master node. The gateway and the UI have external IP (LoadBalancer type service) ports as they should be able to be accessed from outside. Our rationale for making the Gateway externally available is so that applications that are hosted on another cloud service can still use the scrapbook APIs. All the other communication is internal, thus happens via their ClusterIP (internal) ports and will not be available to applications outside the Kuberenetes cluster. An example of a Kubernetes config YAML is given [here](https://github.com/airavata-courses/scrapbook/blob/main-UI/scrapbook-ui/scrapbook-ui.yaml).
+
+### Deployment
+
+#### VM Creation
+
+Using [this](https://github.com/zonca/zonca-blog/blob/master/_posts/2021-01-20-jetstream_kubernetes_kubespray_2.15.0.md) blog we have constructed **Terraform scripts** to automate the creation of VMs on Jetstream. Needless to say, we have ad to install and authenticate the openstack API to work on our local system. The tf file that we have used can be found [here](https://github.com/airavata-courses/scrapbook/blob/k8-cluster-setup/inventory/kubejetstream/cluster.tfvars) where had to specify the cluster name, floating ip, number of nodes, flavor of the VMs and the name of the network. The scripts automatically creates security groups too. Different security groups are created as the Kubernetes Master node requires different ports from the Worker nodes. By default TCP 22 port is open to allow SSHs. To use this script, one has to change the variables mentioned above.
+
+#### Kubernetes Cluster Creation
+
+Using [this](https://github.com/zonca/zonca-blog/blob/master/_posts/2021-01-20-jetstream_kubernetes_kubespray_2.15.0.md) blog we have created **Ansible scripts** to set up the kubernetes cluster. The script uses the node created in the previous section, and installs Kubernetes on them. Then it assigns them roles using various security groups. The master node has port 6443 open for the **Control Plane** to be set up. The worker nodes have port 30000-32767 open. These are ports described in the Kubernetes documentation. By configuring the floating IP of the master node, the ansible script configures the Master and the Worker nodes.
+
+#### Application Deployment
+
+With the VMs created and Kubernetes set up along with the Master and the Worker nodes configured, the last step is to deploy the application on the cloud. For this we have created a [this Bash script](https://github.com/airavata-courses/scrapbook/blob/main/start.sh) to automatically apply the kubernetes configurations on the server. This way, the full process of VM creation, Kubenrnetes configuration and application deployment is automated. Below are the steps to deploy the application after the VMs have been created and Kubernetes cluster configured.
+
+```
+# SSH into the master node of the Kubernetes cluster
+$ git clone https://github.com/airavata-courses/scrapbook.git
+$ cd scrapbook
+$ chmod +x start.sh
+$ ./start.sh
+```
