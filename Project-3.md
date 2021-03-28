@@ -1,1 +1,22 @@
-> Oops, looks like you're a tad bit early! BUT, circle back in a few weeks and you'll get to see what you're looking for! Happy Coding!
+### Improvements
+
+Below are the updates from Milestone 2
+1. Added metadata extractor service to extract metadata from an image.
+2. Integrated kafka between the google drive service and the metadata service to establish a producer-consumer, asynchronous communication medium between the 2 services. 
+3. Implemented a custom sign in and sign up feature for authentication due to the lack of a domain name. Google OAuth only accepts top-level domain names.
+4. Changed and improved the git workflow. Each service now has its own dev and main branch. The CI/CD are linked to these branches to deploy on the production or staging environments.
+5. Updated the overall architecture of the system to incorporate Kubernetes, Jenkins, and Jetstream.
+
+
+### Containerizing Micro-services
+
+All the micro-services have been containerized using Docker. These images are then uploaded to Docker Hub. Below are the links to the service's docker hub images
+
+- [Auth Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-auth-service)
+- [Google Drive Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-googledrive-service)
+- [Image Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-image-service)
+- [Metadata Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-metadata-service)
+- [Metadata S](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-session-service)
+- [Gateway](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-gateway-service)
+- [User Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-user-service)
+- [UI](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-ui)
