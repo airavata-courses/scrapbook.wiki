@@ -40,8 +40,6 @@ All the micro-services have been containerized using Docker. These images are th
 
 ### Establishing CI/CD
 
-Link - http://149.165.171.239:8080/
-
 We have used Jenkins for our CI/CD that is deployed on a VM on jetstream.  We have also set up a github webhook to automatically trigger builds when a push is made to specific branches. Each micro-service has its own Jenkinsfile. Below are the steps in our jenkins pipeline,
 
 1. **Clone repository** - getting the repository from github
@@ -55,7 +53,17 @@ We have used Jenkins for our CI/CD that is deployed on a VM on jetstream.  We ha
 
 ![Jenkins workflow](https://github.com/airavata-courses/scrapbook/blob/main/assets/jenkins-workflow.png)
 
+- Link: http://149.165.171.239:8080/
+- Username: scrapbook_admin
+- Password: sb_admin_ads
+
 #### Continuous Deployment
 
 For CD we tried using various plugins on Jenkins for Kubernetes but they were all not compatible with the current version of Jenkins. So we used a plugin called [SSH Agent](https://plugins.jenkins.io/ssh-agent/) to first establish a connection between Jenkins and the Kubernetes cluster and then copying over the config YAML via `scp` and then applying the config so that these pods/services can be deployed on the cloud.
+
+
+### Unit Tests
+
+Each service has 1-2 unit tests that tests whether the service is up and running. We have tried to keep the unit tests simple, yet effective enough to depict an actual deployment scenario. These unit tests can be found in each of the services. The unit tests need to be passes in order for the services to be deployed. 
+
 
