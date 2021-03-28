@@ -13,6 +13,10 @@ Below are the updates to the application from Milestone 2:
 
 #### Updated Workflow
 
+We updated our github workflow to have separate main and dev branches for each service. A push to any of these branches triggers a build on our Jenkins where the the docker image is built after running unit tests and then the updated image is pushed to Docker Hub. Jenkins also deploys the kubernetes configuration on the master node of the Kubernetes cluster. Kubernetes uses the updated image from docker hub to create its pod.
+
+![Updated Workflow](https://github.com/airavata-courses/scrapbook/blob/main/assets/updated-workflow.png)
+
 
 
 ### Containerizing Micro-services
