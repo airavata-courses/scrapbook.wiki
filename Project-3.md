@@ -37,6 +37,7 @@ All the micro-services have been containerized using Docker. These images are th
 - [User Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-user-service)
 - [UI](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-ui)
 
+We first used `docker-compose` locally to connect all the services and make sure they were working with Dockerfile configurations.
 
 ### Establishing CI/CD
 
@@ -69,6 +70,8 @@ Each service has 1-2 unit tests that tests whether the service is up and running
 
 ### Kubernetes
 
+To create the kubernetes deployment and service scripts, we used **Minikube** to test it out locally. Minikube is an application that allows us to locally create one node of Kubernetes. This way, we had the freedom to play around with the configurations and also debug it. 
+
 Each service has its on deployment/service config files that are applied on the Kubernetes master node. The gateway and the UI have external IP (LoadBalancer type service) ports as they should be able to be accessed from outside. Our rationale for making the Gateway externally available is so that applications that are hosted on another cloud service can still use the scrapbook APIs. All the other communication is internal, thus happens via their ClusterIP (internal) ports and will not be available to applications outside the Kuberenetes cluster. An example of a Kubernetes config YAML is given [here](https://github.com/airavata-courses/scrapbook/blob/main-UI/scrapbook-ui/scrapbook-ui.yaml).
 
 ### Deployment
@@ -92,3 +95,9 @@ $ cd scrapbook
 $ chmod +x start.sh
 $ ./start.sh
 ```
+
+### Reflections
+
+- Before dockerizing, all the URLs in the services (such as the gateway) were all hard coded into the code. We realized that this wouldn't work and would be better to set it dynamically during build time. Therefore we changed all the variables to `environment variables` so that they can be passed either via the Dockerfile, docker-compose or the Kubernetes deployment script.
+
+- 
