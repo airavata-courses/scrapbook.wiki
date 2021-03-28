@@ -1,11 +1,18 @@
 ### Improvements
 
-Below are the updates from Milestone 2
-1. Added metadata extractor service to extract metadata from an image.
+Below are the updates to the application from Milestone 2:
+
+1. Added metadata extractor service to extract metadata from an image and store them in a database.
 2. Integrated kafka between the google drive service and the metadata service to establish a producer-consumer, asynchronous communication medium between the 2 services. 
 3. Implemented a custom sign in and sign up feature for authentication due to the lack of a domain name. Google OAuth only accepts top-level domain names.
-4. Changed and improved the git workflow. Each service now has its own dev and main branch. The CI/CD are linked to these branches to deploy on the production or staging environments.
-5. Updated the overall architecture of the system to incorporate Kubernetes, Jenkins, and Jetstream.
+4. Revamped the session service to also store the user's history and keep track of their actions on the website. These actions can be seen on the UI.
+5. Added the ability for the user to see their shared albums on the UI.
+6. Switched to MongoAtlas and Redis Cloud for persistent storages.
+7. Changed and improved the git workflow. Each service now has its own dev and main branch. The CI/CD are linked to these branches to deploy on the production or staging environments.
+8. Updated the overall architecture of the system to incorporate Kubernetes, Jenkins, and Jetstream.
+
+#### Updated Workflow
+
 
 
 ### Containerizing Micro-services
