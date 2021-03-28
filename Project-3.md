@@ -100,4 +100,8 @@ $ ./start.sh
 
 - Before dockerizing, all the URLs in the services (such as the gateway) were all hard coded into the code. We realized that this wouldn't work and would be better to set it dynamically during build time. Therefore we changed all the variables to `environment variables` so that they can be passed either via the Dockerfile, docker-compose or the Kubernetes deployment script.
 
-- 
+- In order to set up github webhooks that would trigger builds on commits on Jenkins, we had to create a separate VM on Jetstream and deploy an instance of Jenkins on there. An added benefit to doing this is that we don't have to rely on any other 3rd party CI/CD cloud services (eg circleci, travis-ci etc) to have the openstack credentials and private/public keys. Since the VM is on jetstream, these credentails are stored on the VM itself.
+
+- Connecting Jenkins to the Kubernetes master node VM was very difficult. Most of the plugins for Kubernetes on Jenkis is outdated and is not compatible. We had to figure out a workaround for continuous deployment (mentioned above).
+
+- While writing the Kubernetes deployment scripts, learning how container ports work and how they're mapped with their services really helped in configuring our whole system. 
