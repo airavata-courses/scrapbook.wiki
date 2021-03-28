@@ -76,6 +76,8 @@ Each service has its on deployment/service config files that are applied on the 
 
 ### Deployment
 
+The steps are given [here](https://github.com/airavata-courses/scrapbook/wiki/Launching-&-Configuring-Instances)
+
 #### VM Creation
 
 Using [this](https://github.com/zonca/zonca-blog/blob/master/_posts/2021-01-20-jetstream_kubernetes_kubespray_2.15.0.md) blog we have constructed **Terraform scripts** to automate the creation of VMs on Jetstream. Needless to say, we have ad to install and authenticate the openstack API to work on our local system. The tf file that we have used can be found [here](https://github.com/airavata-courses/scrapbook/blob/k8-cluster-setup/inventory/kubejetstream/cluster.tfvars) where had to specify the cluster name, floating ip, number of nodes, flavor of the VMs and the name of the network. The scripts automatically creates security groups too. Different security groups are created as the Kubernetes Master node requires different ports from the Worker nodes. By default TCP 22 port is open to allow SSHs. To use this script, one has to change the variables mentioned above.
