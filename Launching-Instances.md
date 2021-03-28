@@ -41,7 +41,7 @@ To delete the current configurations run,
 bash terraform_destroy.sh
 ```
 
-### Steps to configure Kubeternetes
+### Steps to set up Kubeternetes
 
 - Change folder back to the root of the jetstream_kubespray repository,
 
@@ -61,4 +61,15 @@ Lastly, run
 
 ```
 $ bash k8s_install.sh
+```
+
+### Steps to configure K8 on VM for Jenkins to work
+
+```
+$ ssh ubuntu@<ip_of_master>
+
+# give kubectl access to ubuntu user
+$ mkdir -p /home/$USER/.kube
+$ cp -i /etc/kubernetes/admin.conf /home/$USER/.kube/config
+$ chown $USER:$USER /home/$USER/.kube/config
 ```
