@@ -18,7 +18,6 @@ $ openstack floating ip create public
 $ openstack floating ip list # keep track of the floating ip just created
 
 $ cd inventory/kubejetstream
-
 ```
 
 Edit the following in the `cluster.tfvars` file.
@@ -35,6 +34,11 @@ $ bash terraform_apply.sh
 
 # after the installation has been complete, the output will have the IP of the master node.
 $ ssh ubuntu@<IP>
+```
+
+To delete the current configurations run,
+```
+bash terraform_destroy.sh
 ```
 
 ### Steps to configure Kubeternetes
