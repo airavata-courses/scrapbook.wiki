@@ -53,4 +53,8 @@ $ ansible -i inventory/kubejetstream/hosts -m ping all
 
 - Edit the file: `inventory/kubejetstream/group_vars/k8-cluster/k8-cluster.yml` at line 255 and include the floating IP of your master node.
 
-`$ bash k8s_install.sh`
+Lastly, run
+
+```
+$ bash k8s_install.sh
+```
