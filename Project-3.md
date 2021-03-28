@@ -17,6 +17,11 @@ We updated our github workflow to have separate main and dev branches for each s
 
 ![Updated Workflow](https://github.com/airavata-courses/scrapbook/blob/main/assets/updated-workflow.png)
 
+#### Updated Architecture
+
+The main changes to the architecture includes the addition of internal and external ports, Kubernetes and deployment on a cloud (jetstream). We have also used MongoAtlas and Redis for persistent storages.
+
+![Updated Architecture](https://github.com/airavata-courses/scrapbook/blob/main/assets/updated-architecture.png)
 
 
 ### Containerizing Micro-services
