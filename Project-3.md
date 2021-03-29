@@ -1,4 +1,4 @@
-### Improvements
+### Updates
 
 Below are the updates to the application from Milestone 2:
 
@@ -11,6 +11,7 @@ Below are the updates to the application from Milestone 2:
 7. Changed and improved the git workflow. Each service now has its own dev and main branch. The CI/CD are linked to these branches to deploy on the production or staging environments.
 8. Updated the overall architecture of the system to incorporate Kubernetes, Jenkins, and Jetstream.
 9. Incorporated production and staging version of the application.
+10. Configured an Ingress Controller to route external traffic and add a domain name to our server.
 
 #### Updated Workflow
 
