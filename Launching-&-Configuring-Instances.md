@@ -70,6 +70,7 @@ $ ssh ubuntu@<ip_of_master_node>
 $ sudo su
 $ kubectl get pods --all-namespaces # this should give you a list of all the pods running in the control plane
 ```
+---
 
 ### Steps to configure Jenkins and K8 Cluster
 
