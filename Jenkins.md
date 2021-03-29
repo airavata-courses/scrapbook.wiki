@@ -33,3 +33,7 @@
    - Script Path: scrapbook-ui/Jenkinsfile (or any service)
    - Lightweight checkout: Checked
 6. Save
+
+### Configuring with Kubernetes Cluster
+
+Check [this](https://github.com/airavata-courses/scrapbook/wiki/Launching-&-Configuring-Instances#steps-to-configure-jenkins-and-k8-cluster) link to configure CD from Jenkins to Kubernetes
