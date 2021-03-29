@@ -27,7 +27,7 @@
    * [User Service](https://github.com/airavata-courses/scrapbook/wiki/User-Service)
    * [Meta Data Extractor](https://github.com/airavata-courses/scrapbook/wiki/Meta-Data-Extractor-Microservice)
 * [Jenkins](https://github.com/airavata-courses/scrapbook/wiki/Jenkins)
-* [Launching & Configuring Instances](https://github.com/airavata-courses/scrapbook/wiki/Launching-&-Configuring-Instances#steps-to-configure-jenkins-and-k8-cluster)
+* [Launching & Configuring Instances](https://github.com/airavata-courses/scrapbook/wiki/Launching-&-Configuring-Instances)
 * [Local Installation](https://github.com/airavata-courses/scrapbook/wiki/Local-Installation)
 
 ***
