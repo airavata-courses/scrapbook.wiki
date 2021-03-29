@@ -39,7 +39,14 @@ All the micro-services have been containerized using Docker. These images are th
 - [UI](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-ui)
 
 Below are the links to the services' staging docker hub images
-> chirag add your links here
+- [Auth Service](https://hub.docker.com/repository/docker/chiragindi/scrapbook-staging-auth-service)
+- [Google Drive Service](https://hub.docker.com/repository/docker/chiragindi/scrapbook-staging-googledrive-service)
+- [Image Service](https://hub.docker.com/repository/docker/chiragindi/scrapbook-staging-image-service)
+- [Metadata Service](https://hub.docker.com/repository/docker/chiragindi/scrapbook-staging-metadata-service)
+- [Metadata S](https://hub.docker.com/repository/docker/chiragindi/scrapbook-staging-session-service)
+- [Gateway](https://hub.docker.com/repository/docker/chiragindi/scrapbook-staging-gateway-service)
+- [User Service](https://hub.docker.com/repository/docker/chiragindi/scrapbook-staging-user-service)
+- [UI](https://hub.docker.com/repository/docker/chiragindi/scrapbook-staging-ui)
 
 
 We first used `docker-compose` locally to connect all the services and make sure they were working with Dockerfile configurations.
