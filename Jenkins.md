@@ -1,6 +1,6 @@
 ## Set Up Jenkins
 
-- Url: http://149.165.171.239:8080/
+Jenkins instance is deployed at: http://149.165.171.239:8080/
 
 ### Download Plugins (only for local systems)
 
