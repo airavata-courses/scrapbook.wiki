@@ -1,4 +1,4 @@
-Inspired from blog: https://webcache.googleusercontent.com/search?q=cache:0eKg6lu_Kl4J:https://zonca.dev/2021/01/kubernetes-jetstream-kubespray.html+&cd=1&hl=en&ct=clnk&gl=us
+Inspired from [this](https://webcache.googleusercontent.com/search?q=cache:0eKg6lu_Kl4J:https://zonca.dev/2021/01/kubernetes-jetstream-kubespray.html+&cd=1&hl=en&ct=clnk&gl=us) blog.
 
 ### Dependencies
 - Terraform ([installation guide)](https://webcache.googleusercontent.com/search?q=cache:0eKg6lu_Kl4J:https://zonca.dev/2021/01/kubernetes-jetstream-kubespray.html+&cd=1&hl=en&ct=clnk&gl=us)
