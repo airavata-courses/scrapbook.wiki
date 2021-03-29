@@ -75,7 +75,7 @@ Here is how our Jenkins instance can be accessed,
 
 #### Continuous Deployment
 
-For CD we tried using various plugins on Jenkins for Kubernetes but they were all not compatible with the current version of Jenkins. So we used a plugin called [SSH Agent](https://plugins.jenkins.io/ssh-agent/) to first establish a connection between Jenkins and the Kubernetes cluster and then copying over the config YAML via `scp` and then applying the config so that these pods/services can be deployed on the cloud. Therefore, in order to set up CD for a new VM, one would need to manually configure the 2 VMs.
+For CD we tried using various plugins on Jenkins for Kubernetes but they were all not compatible with the current version of Jenkins. So we used a plugin called [SSH Agent](https://plugins.jenkins.io/ssh-agent/) to first establish a connection between Jenkins and the Kubernetes cluster and then copying over the config YAML via `scp` and then applying the config so that these pods/services can be deployed on the cloud. Therefore, in order to set up CD for a new VM, one would need to manually configure the 2 VMs. See [this link](https://github.com/airavata-courses/scrapbook/wiki/Launching-&-Configuring-Instances#steps-to-configure-jenkins-and-k8-cluster) to add your Jenkins VM to connect to the Kubernetes cluster.
 
 
 ### Unit Tests
