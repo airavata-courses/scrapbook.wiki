@@ -29,6 +29,7 @@
    * [Classifier](https://github.com/airavata-courses/scrapbook/wiki/Classifier-Microservice)
    * [Meta Data Extractor](https://github.com/airavata-courses/scrapbook/wiki/Meta-Data-Extractor-Microservice)
 * [Jenkins](https://github.com/airavata-courses/scrapbook/wiki/Jenkins)
+* [Launching & Configuring Instances0(https://github.com/airavata-courses/scrapbook/wiki/Launching-&-Configuring-Instances#steps-to-configure-jenkins-and-k8-cluster)
 * [Local Installation](https://github.com/airavata-courses/scrapbook/wiki/Local-Installation)
 
 ***
