@@ -27,7 +27,7 @@ The main changes to the architecture includes the addition of internal and exter
 
 ### Containerizing Micro-services
 
-All the micro-services have been containerized using Docker. These images are then uploaded to Docker Hub. We have incorporated production version and staging version for the images. Below are the links to the service's production docker hub images,
+All the micro-services have been containerized using Docker. These images are then uploaded to Docker Hub. We have incorporated production version and staging version for the images. Below are the links to the services' production docker hub images,
 
 - [Auth Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-auth-service)
 - [Google Drive Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-googledrive-service)
@@ -38,7 +38,7 @@ All the micro-services have been containerized using Docker. These images are th
 - [User Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-user-service)
 - [UI](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-ui)
 
-Below are the links to the service's staging docker hub images
+Below are the links to the services' staging docker hub images
 > chirag add your links here
 
 
