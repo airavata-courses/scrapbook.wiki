@@ -63,13 +63,61 @@ Lastly, run
 $ bash k8s_install.sh
 ```
 
-### Steps to configure K8 on VM for Jenkins to work
+Once this completes (in about 10 minutes), to see if everything was installed correctly you can run,
 
 ```
-$ ssh ubuntu@<ip_of_master>
-
-# give kubectl access to ubuntu user
-$ mkdir -p /home/$USER/.kube
-$ cp -i /etc/kubernetes/admin.conf /home/$USER/.kube/config
-$ chown $USER:$USER /home/$USER/.kube/config
+$ ssh ubuntu@<ip_of_master_node>
+$ sudo su
+$ kubectl get pods --all-namespaces # this should give you a list of all the pods running in the control plane
 ```
+
+### Steps to configure Jenkins and K8 Cluster
+
+For CD to work, Jenkins and the K8 cluster need to be connected. Since we are using SSH to connect them, we need to establish a key/value pair connection.
+
+1. Generate a key-value pair
+
+   ```
+   $ ssh-keygen -t rsa -b 4096
+   $ cd ~/.ssh
+   $ cat id_rsa.pub
+   ```
+Copy the contents of the `id_rsa.pub` file. This is the public key that needs to be added to the kubernetes cluster.
+
+2. Add the public key to the kubernetes cluster (master node)
+   ```
+   $ ssh ubuntu@<ip_of_master>
+   $ cd ~/.ssh
+   $ vi authorized_keys
+   $ <paste the value that you copied before>
+   ```
+
+3. Lastly, root access needs to be given to the default user (ubuntu). This is because form Jenkins we cannot run a `sudo su` command to change the user.
+
+   ```
+   # adding the kube config to the ubunut user
+   $ ssh ubuntu@<ip_of_master>
+   
+   # give kubectl access to ubuntu user
+   $ mkdir -p /home/$USER/.kube
+   $ cp -i /etc/kubernetes/admin.conf /home/$USER/.kube/config
+   $ chown $USER:$USER /home/$USER/.kube/config
+   ```
+
+   Add the ubuntu users in the sudoers file
+   ```
+   $ vi /etc/sudoers
+
+
+   # under root write the same for the ubuntu user
+   # your sudoers file should look like this
+   
+   # User privilege specification
+   root	ALL=(ALL:ALL) ALL
+   ubuntu  ALL=(ALL:ALL) ALL
+   ```
+
+To see if its working, in the ubuntu user, run
+```kubectl get nodes```
+
+If you get an error which says `could not connect to localhost` try to redo the steps by verifying the user privileges. 
