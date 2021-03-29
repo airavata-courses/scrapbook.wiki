@@ -20,9 +20,9 @@ We are developing a full-stack microservice-based application, which supports a 
 - **Database**: MongoDB
 - **Cloud/blob storage**: Google Drive/OneDrive 
 - **APIs**: REST
-
-
-![The architecture](https://raw.githubusercontent.com/airavata-courses/scrapbook/feat/hp/mockups/diagrams/architecture.png)
+- **Async Communication**: Kafka
+- **CI/CD**: Jenkins
+- **Cloud**: Openstack Jetstream
 
 
 ### What can it do?
