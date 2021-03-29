@@ -121,6 +121,18 @@ $ chmod +x deploy.sh
 $ ./deploy.sh
 ```
 
+- The production version is currently deployed at http://scrapbook.rocks/
+
+- The staging version is currently deployed at http://staging.scrapbook.rocks/
+
+#### Trigger a Production build
+
+Make a push to the `main` branch and Jenkins will automatically deploy the whole application
+
+#### Trigger a Staging build
+
+Make a push to the `develop` branch and Jenkins will automatically deploy the whole application
+
 ### Reflections
 
 - Before dockerizing, all the URLs in the services (such as the gateway) were all hard coded into the code. We realized that this wouldn't work and would be better to set it dynamically during build time. Therefore we changed all the variables to `environment variables` so that they can be passed either via the Dockerfile, docker-compose or the Kubernetes deployment script.
