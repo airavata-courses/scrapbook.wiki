@@ -13,7 +13,7 @@
 ***
 
 #### Documentation
-* [Architecture](https://github.com/airavata-courses/scrapbook/blob/main/assets/updated-architecture.png)
+* [Architecture](https://github.com/airavata-courses/scrapbook/wiki/Architecture)
 * [Workflows & Use Case Diagram](https://github.com/airavata-courses/scrapbook/wiki/User-Workflows-and-Use-Case-Diagram)
 * [Mockups](https://github.com/airavata-courses/scrapbook/wiki/Mockups)
 * [Front-end](https://github.com/airavata-courses/scrapbook/wiki/Frontend)
