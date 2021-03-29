@@ -117,8 +117,8 @@ With the VMs created and Kubernetes set up along with the Master and the Worker 
 $ git clone https://github.com/airavata-courses/scrapbook.git
 $ cd scrapbook
 $ sudo su
-$ chmod +x start.sh
-$ ./start.sh
+$ chmod +x deploy.sh
+$ ./deploy.sh
 ```
 
 ### Reflections
