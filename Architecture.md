@@ -1,6 +1,6 @@
 ## Architecture
 
-![Architecture](https://github.com/airavata-courses/scrapbook/blob/main/assets/updated-architecture.png)
+![Architecture](https://github.com/airavata-courses/scrapbook/blob/main/assets/new-architecture.png)
 
 ## System Workflow
 
