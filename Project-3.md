@@ -26,7 +26,7 @@ The main changes to the architecture includes the addition of internal and exter
 
 ### Containerizing Micro-services
 
-All the micro-services have been containerized using Docker. These images are then uploaded to Docker Hub. Below are the links to the service's docker hub images
+All the micro-services have been containerized using Docker. These images are then uploaded to Docker Hub. We have incorporated production version and staging version for the images. Below are the links to the service's production docker hub images,
 
 - [Auth Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-auth-service)
 - [Google Drive Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-googledrive-service)
@@ -37,11 +37,15 @@ All the micro-services have been containerized using Docker. These images are th
 - [User Service](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-user-service)
 - [UI](https://hub.docker.com/repository/docker/hrishikeshpaul/scrapbook-ui)
 
+Below are the links to the service's staging docker hub images
+> chirag add your links here
+
+
 We first used `docker-compose` locally to connect all the services and make sure they were working with Dockerfile configurations.
 
 ### Establishing CI/CD
 
-We have used Jenkins for our CI/CD that is deployed on a VM on jetstream.  We have also set up a github webhook to automatically trigger builds when a push is made to specific branches. Each micro-service has its own Jenkinsfile. Below are the steps in our jenkins pipeline,
+We have used Jenkins for our CI/CD that is deployed on a VM on jetstream.  We have also set up a github webhook to automatically trigger builds when a push is made to specific branches. Each micro-service has its own Jenkinsfile.  Below are the steps in our jenkins pipeline,
 
 1. **Clone repository** - getting the repository from github
 2. **Prepare repository** - due to our folder structure (with the files being in a sub-directory), we need to process the folders in order to access the files.
@@ -52,7 +56,15 @@ We have used Jenkins for our CI/CD that is deployed on a VM on jetstream.  We ha
 7. **Deleting local image** - cleaning up the local image so that dangling images do not consume space
 8. **Deploy on kubernetes** - ssh'ing in the kubernetes master node and applying the deployment/service config files to create a pod/service. 
 
-![Jenkins workflow](https://github.com/airavata-courses/scrapbook/blob/main/assets/jenkins-workflow.png)
+Jenkins is configured for 2 production and staging that deploys the application on our staging VM. Snippets of each are shown below,
+
+**Production**
+
+![Production Jenkins](https://github.com/airavata-courses/scrapbook/blob/main/assets/jenkins-main.png)
+
+**Staging**
+
+![Staging Jenkins](https://github.com/airavata-courses/scrapbook/blob/main/assets/jenkins-staging.png)
 
 - Link: http://149.165.171.239:8080/
 - Username: scrapbook_admin
