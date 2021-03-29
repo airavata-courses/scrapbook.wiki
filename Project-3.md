@@ -10,10 +10,11 @@ Below are the updates to the application from Milestone 2:
 6. Switched to MongoAtlas and Redis Cloud for persistent storages.
 7. Changed and improved the git workflow. Each service now has its own dev and main branch. The CI/CD are linked to these branches to deploy on the production or staging environments.
 8. Updated the overall architecture of the system to incorporate Kubernetes, Jenkins, and Jetstream.
+9. Incorporated production and staging version of the application.
 
 #### Updated Workflow
 
-We updated our github workflow to have separate main and dev branches for each service. A push to any of these branches triggers a build on our Jenkins where the the docker image is built after running unit tests and then the updated image is pushed to Docker Hub. Jenkins also deploys the kubernetes configuration on the master node of the Kubernetes cluster. Kubernetes uses the updated image from docker hub to create its pod.
+We updated our github workflow to have separate main and dev branches for each service. This allowed us to create a [production version](http://149.165.169.58:30000/) and [staging version](http://149.165.169.58:30000/) for our application, that are hosted on separated VMs and separate Kubernetes clusters. A push to any of these branches triggers a build on our Jenkins where the the docker image is built after running unit tests and then the updated image is pushed to Docker Hub. Jenkins also deploys the Kubernetes configuration on the master node of the respective Kubernetes cluster. Kubernetes uses the updated image from docker hub to create its pod, hence deploying the application.
 
 ![Updated Workflow](https://github.com/airavata-courses/scrapbook/blob/main/assets/updated-workflow.png)
 
@@ -66,33 +67,35 @@ Jenkins is configured for 2 production and staging that deploys the application 
 
 ![Staging Jenkins](https://github.com/airavata-courses/scrapbook/blob/main/assets/jenkins-staging.png)
 
+Here is how our Jenkins instance can be accessed,
+
 - Link: http://149.165.171.239:8080/
 - Username: scrapbook_admin
 - Password: sb_admin_ads
 
 #### Continuous Deployment
 
-For CD we tried using various plugins on Jenkins for Kubernetes but they were all not compatible with the current version of Jenkins. So we used a plugin called [SSH Agent](https://plugins.jenkins.io/ssh-agent/) to first establish a connection between Jenkins and the Kubernetes cluster and then copying over the config YAML via `scp` and then applying the config so that these pods/services can be deployed on the cloud.
+For CD we tried using various plugins on Jenkins for Kubernetes but they were all not compatible with the current version of Jenkins. So we used a plugin called [SSH Agent](https://plugins.jenkins.io/ssh-agent/) to first establish a connection between Jenkins and the Kubernetes cluster and then copying over the config YAML via `scp` and then applying the config so that these pods/services can be deployed on the cloud. Therefore, in order to set up CD for a new VM, one would need to manually configure the 2 VMs.
 
 
 ### Unit Tests
 
-Each service has 1-2 unit tests that tests whether the service is up and running. We have tried to keep the unit tests simple, yet effective enough to depict an actual deployment scenario. These unit tests can be found in each of the services. The unit tests need to be passes in order for the services to be deployed. 
+Each service has a few unit tests that tests whether the service is up and running. We have tried to keep the unit tests simple, yet effective enough to depict an actual deployment scenario. These unit tests can be found in each of the services. The unit tests need to be passes in order for the services to be deployed. 
 
 
 ### Kubernetes
 
-To create the kubernetes deployment and service scripts, we used **Minikube** to test it out locally. Minikube is an application that allows us to locally create one node of Kubernetes. This way, we had the freedom to play around with the configurations and also debug it. 
+To create the Kubernetes deployment and service scripts, we used **Minikube** to test it out locally. Minikube is an application that allows us to locally create one node of Kubernetes. This way, we had the freedom to play around with the configurations and also debug it. 
 
 Each service has its on deployment/service config files that are applied on the Kubernetes master node. The gateway and the UI have external IP (LoadBalancer type service) ports as they should be able to be accessed from outside. Our rationale for making the Gateway externally available is so that applications that are hosted on another cloud service can still use the scrapbook APIs. All the other communication is internal, thus happens via their ClusterIP (internal) ports and will not be available to applications outside the Kuberenetes cluster. An example of a Kubernetes config YAML is given [here](https://github.com/airavata-courses/scrapbook/blob/main-UI/scrapbook-ui/scrapbook-ui.yaml).
 
 ### Deployment
 
-The steps are given [here](https://github.com/airavata-courses/scrapbook/wiki/Launching-&-Configuring-Instances)
+The steps to create VMs and configure Kubernetes are given [here](https://github.com/airavata-courses/scrapbook/wiki/Launching-&-Configuring-Instances)
 
 #### VM Creation
 
-Using [this](https://github.com/zonca/zonca-blog/blob/master/_posts/2021-01-20-jetstream_kubernetes_kubespray_2.15.0.md) blog we have constructed **Terraform scripts** to automate the creation of VMs on Jetstream. Needless to say, we have ad to install and authenticate the openstack API to work on our local system. The tf file that we have used can be found [here](https://github.com/airavata-courses/scrapbook/blob/k8-cluster-setup/inventory/kubejetstream/cluster.tfvars) where had to specify the cluster name, floating ip, number of nodes, flavor of the VMs and the name of the network. The scripts automatically creates security groups too. Different security groups are created as the Kubernetes Master node requires different ports from the Worker nodes. By default TCP 22 port is open to allow SSHs. To use this script, one has to change the variables mentioned above.
+Using [this](https://github.com/zonca/zonca-blog/blob/master/_posts/2021-01-20-jetstream_kubernetes_kubespray_2.15.0.md) blog we have constructed **Terraform scripts** to automate the creation of VMs on Jetstream. Needless to say, we have ad to install and authenticate the openstack API to work on our local system. The `tf` file that we have used can be found [here](https://github.com/airavata-courses/scrapbook/blob/k8-cluster-setup/inventory/kubejetstream/cluster.tfvars) where had to specify the cluster name, floating ip, number of nodes, flavor of the VMs and the name of the network. The scripts automatically creates security groups too. Different security groups are created as the Kubernetes Master node requires different ports from the Worker nodes. By default TCP 22 port is open to allow SSHs. To use this script, one has to change the variables mentioned above.
 
 #### Kubernetes Cluster Creation
 
@@ -106,6 +109,7 @@ With the VMs created and Kubernetes set up along with the Master and the Worker 
 # SSH into the master node of the Kubernetes cluster
 $ git clone https://github.com/airavata-courses/scrapbook.git
 $ cd scrapbook
+$ sudo su
 $ chmod +x start.sh
 $ ./start.sh
 ```
