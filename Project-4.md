@@ -1,6 +1,6 @@
 ## Load Testing Results
 
-### Test 1 - 3 service replicas
+### Test 1: 3 service replicas
 
 We have used **3** service replicas for Test 1 and varied the number of requests per second.
 
