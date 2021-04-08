@@ -1,6 +1,6 @@
 ## Load Testing Results
 
-### Test 1
+### Test 1 - 3 service replicas
 
 We have used **3** service replicas for Test 1 and varied the number of requests per second.
 
@@ -23,6 +23,27 @@ We have used **3** service replicas for Test 1 and varied the number of requests
 > Services Used
 > plot here
 > after killing the image pods
+
+#### Number of users: 1000
+
+##### User Interface
+> Services Used
+> plot here
+
+##### Login
+> Services Used
+> plot here
+
+##### Get Albums
+> Services Used
+> plot here
+> after killing the image pods
+
+##### Get Images
+> Services Used
+> plot here
+> after killing the image pods
+
 
 #### Spike Test
 
@@ -49,5 +70,6 @@ We have used **3** service replicas for Test 1 and varied the number of requests
 - Max Throughput: 
 - Fault Rate: 
 > plot
+
 
 
