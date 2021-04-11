@@ -4,7 +4,8 @@
 
 We have used **3** service replicas for Test 1 and varied the number of requests per second.
 
-#### Number of users: 100
+#### Number of users: 1000
+10 requests per second (ramp up time of 100)
 
 ##### User Interface
 > Services Used
@@ -24,7 +25,7 @@ We have used **3** service replicas for Test 1 and varied the number of requests
 > plot here
 > after killing the image pods
 
-#### Number of users: 1000
+#### Number of users: 10000
 
 ##### User Interface
 > Services Used
