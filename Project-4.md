@@ -4,26 +4,6 @@
 
 We have used **3** service replicas for Test 1 and varied the number of requests per second.
 
-#### Number of users: 1000, Ramp-up time: 100 (10 requests/s)
-
-##### User Interface
-> Services Used
-> plot here
-
-##### Login
-> Services Used
-> plot here
-
-##### Get Albums
-> Services Used
-> plot here
-> after killing the image pods
-
-##### Get Images
-> Services Used
-> plot here
-> after killing the image pods
-
 #### Number of users: 10000
 
 ##### User Interface
@@ -43,8 +23,6 @@ We have used **3** service replicas for Test 1 and varied the number of requests
 > Services Used
 > plot here
 > after killing the image pods
-
-
 
 
 #### Spike Test
