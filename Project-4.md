@@ -4,8 +4,7 @@
 
 We have used **3** service replicas for Test 1 and varied the number of requests per second.
 
-#### Number of users: 1000
-10 requests per second (ramp up time of 100)
+#### Number of users: 1000, Ramp-up time: 100 (10 requests/s)
 
 ##### User Interface
 > Services Used
