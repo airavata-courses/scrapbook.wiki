@@ -59,27 +59,24 @@ Summary
 #### Spike Test
 
 ##### User Interface
-- Max Users: 
-- Max Throughput: 
-- Fault Rate: 
+
+Users, throughput and error rate: 
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/ui-10000-fault-summary.png)
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/ui-10000-fault.png)
 
 ##### Login
-- Max Users: 
-- Max Throughput: 
-- Fault Rate: 
+
+Users, throughput and error rate: 
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/login-10000-fault-summary.png)
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/login-10000-fault.png)
 
 ##### Get Albums
-- Max Users: 
-- Max Throughput: 
-- Fault Rate: 
+
+Users, throughput and error rate: 
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/album_10000-fault-summary.png)
 
