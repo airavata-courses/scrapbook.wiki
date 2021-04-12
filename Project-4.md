@@ -74,12 +74,18 @@ Summary
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/login-10000-fault-summary.png)
 
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/login-10000-fault.png)
 
 ##### Get Albums
 - Max Users: 
 - Max Throughput: 
 - Fault Rate: 
-> plot
+
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/album_10000-fault-summary.png)
+
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/album_10000-fault.png)
+
+
 
 ##### Get Images
 - Max Users: 
