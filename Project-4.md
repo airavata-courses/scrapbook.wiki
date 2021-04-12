@@ -51,9 +51,20 @@ Summary
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/album_10000-summary.png)
 
 ##### Get Images
-> Services Used
-> plot here
-> after killing the image pods
+
+Services Used
+- Gateway
+- Session 
+- Image
+
+
+Graph
+
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000-graph.png)
+
+Summary
+
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000-summary.png)
 
 
 #### Spike Test
@@ -85,10 +96,12 @@ Users, throughput and error rate:
 
 
 ##### Get Images
-- Max Users: 
-- Max Throughput: 
-- Fault Rate: 
-> plot
+
+Users, throughput and error rate: 
+
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000_fault-summary.png)
+
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000_fault-graph.png)
 
 
 
