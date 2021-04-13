@@ -104,4 +104,108 @@ Users, throughput and error rate:
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000_fault-graph.png)
 
 
+### Test 1: 5 service replicas
+
+We have used **5** service replicas for Test 1 and varied the number of requests per second.
+
+#### Number of users: 10000
+
+##### User Interface
+
+Services Used:
+- UI 
+
+Graph
+
+![ui load test]()
+
+Summary
+![]()
+
+##### Login
+Services Used:
+- Gateway
+- User
+- Session
+- Auth 
+
+Graph
+
+![]()
+
+Summary
+
+![]()
+
+
+##### Get Albums
+
+Services Used
+- Gateway
+- Session 
+- Image
+- Google Drive
+
+Graph
+
+![]()
+
+Summary
+
+![]()
+
+##### Get Images
+
+Services Used
+- Gateway
+- Session 
+- Image
+
+
+Graph
+
+![]()
+
+Summary
+
+![]()
+
+
+#### Spike Test
+
+##### User Interface
+
+Users, throughput and error rate: 
+
+![]()
+
+![]()
+
+##### Login
+
+Users, throughput and error rate: 
+
+![]()
+
+![]()
+
+##### Get Albums
+
+Users, throughput and error rate: 
+
+![]()
+
+![]()
+
+
+
+##### Get Images
+
+Users, throughput and error rate: 
+
+![]()
+
+![]()
+
+
 
