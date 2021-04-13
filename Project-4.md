@@ -164,11 +164,11 @@ Services Used
 
 Graph
 
-![]()
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/images_10000-graph.png)
 
 Summary
 
-![]()
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/images_10000-summary.png)
 
 
 #### Spike Test
