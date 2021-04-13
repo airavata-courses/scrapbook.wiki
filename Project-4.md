@@ -148,7 +148,7 @@ Services Used
 
 Graph
 
-![]()
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/album_10000-graph.png)
 
 Summary
 
