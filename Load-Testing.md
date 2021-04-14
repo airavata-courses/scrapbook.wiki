@@ -5,7 +5,7 @@ We have performed load testing using Jmeter using 3 service replicas and 5 servi
 * Get Image
 * Get Albums
 
-#Steps:
+# Steps:
 
 1. Open terminal at bin folder of apache-jmeter
 
