@@ -8,7 +8,7 @@
 
 #### [Project 4](https://github.com/airavata-courses/scrapbook/wiki/Project-4)
 * [Load Testing](https://github.com/airavata-courses/scrapbook/wiki/Load-Testing)
-* [Spike Testing] (https://github.com/airavata-courses/scrapbook/wiki/Spike-Testing)
+* [Spike Testing](https://github.com/airavata-courses/scrapbook/wiki/Spike-Testing)
 
 #### [Project 5](https://github.com/airavata-courses/scrapbook/wiki/Project-5)
 
