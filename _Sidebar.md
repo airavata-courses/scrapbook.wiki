@@ -8,7 +8,7 @@
 
 #### [Project 4](https://github.com/airavata-courses/scrapbook/wiki/Project-4)
 *[Load Testing](https://github.com/airavata-courses/scrapbook/wiki/Load-Testing)
-   * [Landing Page]
+   * [Landing Page](https://github.com/airavata-courses/scrapbook/wiki/Landing-Page)
    * [Login]
    * [Get Albums]
    * [Get Images]
