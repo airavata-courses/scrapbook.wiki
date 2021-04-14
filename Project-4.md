@@ -60,11 +60,11 @@ Services Used
 
 Graph
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000-graph.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/loadtesting/images_10000-graph.png)
 
 Summary
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/loadtesting/images_10000-summary.png)
 
 
 #### Fault Tolerance Test
@@ -73,25 +73,25 @@ Summary
 
 Users, throughput and error rate: 
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/ui-10000-fault-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/loadtesting/ui-10000-fault-summary.png)
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/ui-10000-fault.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/loadtesting/ui-10000-fault.png)
 
 ##### Login
 
 Users, throughput and error rate: 
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/login-10000-fault-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/loadtesting/login-10000-fault-summary.png)
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/login-10000-fault.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/loadtesting/login-10000-fault.png)
 
 ##### Get Albums
 
 Users, throughput and error rate: 
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/album_10000-fault-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/loadtesting/album_10000-fault-summary.png)
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/album_10000-fault.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/loadtesting/album_10000-fault.png)
 
 
 
@@ -99,9 +99,9 @@ Users, throughput and error rate:
 
 Users, throughput and error rate: 
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000_fault-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/loadtesting/images_10000_fault-summary.png)
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000_fault-graph.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/loadtesting/images_10000_fault-graph.png)
 
 
 ### Test 2: 5 service replicas
@@ -148,7 +148,7 @@ Services Used
 
 Graph
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/album_10000-graph.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/loadtesting/album_10000-graph.png)
 
 Summary
 
@@ -164,27 +164,27 @@ Services Used
 
 Graph
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/images_10000-graph.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/images_10000-graph.png)
 
 Summary
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/images_10000-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/images_10000-summary.png)
 
 #### Fault Tolerance Test
 ##### Get Images
 
 
 Graph
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/images_10000_fault-graph.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/images_10000_fault-graph.png)
 Summary
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/images_10000-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/iloadtesting/mages_10000-summary.png)
 ##### Get Albums
 
 Graph
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/album_10000-fault.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/loadtesting/album_10000-fault.png)
 Summary
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/album_10000-fault-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/loadtesting/album_10000-fault-summary.png)
 #### Spike Test
 
 ##### User Interface
