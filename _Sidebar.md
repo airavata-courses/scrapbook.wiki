@@ -20,8 +20,6 @@
    * [Get Albums](https://github.com/airavata-courses/scrapbook/wiki/GetAlbums)
    * [Get Images](https://github.com/airavata-courses/scrapbook/wiki/GetImages)
 
-* [Project 4 Summary](https://github.com/airavata-courses/scrapbook/wiki/Project-4-Summary)
-
 #### [Project 5](https://github.com/airavata-courses/scrapbook/wiki/Project-5)
 
 
