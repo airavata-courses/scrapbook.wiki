@@ -18,7 +18,7 @@ Summary
 
 We have used **5** service replicas for Test 2 and varied the number of requests per second.
 
-#### Number of users: 100000
+#### Number of users: 10000
 
 ##### User Interface
 
