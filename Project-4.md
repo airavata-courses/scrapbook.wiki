@@ -67,7 +67,7 @@ Summary
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000-summary.png)
 
 
-#### Spike Test
+#### Fault Tolerance Test
 
 ##### User Interface
 
@@ -104,9 +104,9 @@ Users, throughput and error rate:
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%203%20rep/images_10000_fault-graph.png)
 
 
-### Test 1: 5 service replicas
+### Test 2: 5 service replicas
 
-We have used **5** service replicas for Test 1 and varied the number of requests per second.
+We have used **5** service replicas for Test 2 and varied the number of requests per second.
 
 #### Number of users: 10000
 
@@ -170,7 +170,21 @@ Summary
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/images_10000-summary.png)
 
+#### Fault Tolerance Test
+##### Get Images
 
+
+Graph
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/images_10000_fault-graph.png)
+Summary
+
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/images_10000-summary.png)
+##### Get Albums
+
+Graph
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/album_10000-fault.png)
+Summary
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/album_10000-fault-summary.png)
 #### Spike Test
 
 ##### User Interface
