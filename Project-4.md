@@ -2,7 +2,7 @@ All the images and jmx files can be found here - https://github.com/airavata-cou
 
 Through load, fault tolerance and spike testing, we could qualitatively define our system limits and behavior towards a large number of users. Below are a few pointers that sum up our testing.
 
-## Contents
+## Testing Results
 
 * [Load Testing](https://github.com/airavata-courses/scrapbook/wiki/Load-Testing)
    * [Landing Page](https://github.com/airavata-courses/scrapbook/wiki/Load-Testing-results-for-Landing-Page)
