@@ -27,7 +27,7 @@ Services Used:
 
 Graph
 
-![ui load test]()
+![ui load test](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%205%20rep/loadtesting/ui_10000-graph.png)
 
 Summary
-![]()
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%205%20rep/loadtesting/ui_10000-summary.png)
