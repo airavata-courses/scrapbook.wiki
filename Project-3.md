@@ -17,13 +17,13 @@ Below are the updates to the application from Milestone 2:
 
 We updated our github workflow to have separate main and dev branches for each service. This allowed us to create a [production version](http://149.165.169.58:30000/) and [staging version](http://149.165.169.58:30000/) for our application, that are hosted on separated VMs and separate Kubernetes clusters. A push to any of these branches triggers a build on our Jenkins where the the docker image is built after running unit tests and then the updated image is pushed to Docker Hub. Jenkins also deploys the Kubernetes configuration on the master node of the respective Kubernetes cluster. Kubernetes uses the updated image from docker hub to create its pod, hence deploying the application.
 
-![Updated Workflow](https://github.com/airavata-courses/scrapbook/blob/main/assets/updated-workflow.png)
+![Updated Workflow](https://github.com/airavata-courses/scrapbook/blob/assets/assets/updated-workflow.png)
 
 #### Updated Architecture
 
 The main changes to the architecture includes the addition of Kubernetes and deployment on a cloud (jetstream). To route the external traffic to our internal services, we have made use of an Ingress controller. This also gives us the ability to add a DNS to our cloud. We have also used MongoAtlas and Redis for persistent storages.
 
-![Updated Architecture](https://github.com/airavata-courses/scrapbook/blob/main/assets/new-architecture.png)
+![Updated Architecture](https://github.com/airavata-courses/scrapbook/blob/assets/assets/new-architecture.png)
 
 
 ### Containerizing Micro-services
@@ -69,11 +69,11 @@ Jenkins is configured for 2 production and staging that deploys the application 
 
 **Production**
 
-![Production Jenkins](https://github.com/airavata-courses/scrapbook/blob/main/assets/jenkins-main.png)
+![Production Jenkins](https://github.com/airavata-courses/scrapbook/blob/assets/assets/jenkins-main.png)
 
 **Staging**
 
-![Staging Jenkins](https://github.com/airavata-courses/scrapbook/blob/main/assets/jenkins-staging.png)
+![Staging Jenkins](https://github.com/airavata-courses/scrapbook/blob/assets/assets/jenkins-staging.png)
 
 Here is how our Jenkins instance can be accessed,
 
