@@ -36,3 +36,7 @@ Summary
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/images_10000-summary.png)
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/ResponseTimeOverview.png)
+
+Latencies over Time
+
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/flotLatenciesOverTime.png)
