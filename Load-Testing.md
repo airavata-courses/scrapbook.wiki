@@ -12,9 +12,9 @@ GUI Mode
 
 * > ./jmeter.sh 
 * > Create Thread group :
-*      Number of threads : 1000
-*      Ramp-up period : 10
-*      Loop count: 10
+     Number of threads : 1000
+     Ramp-up period : 10
+     Loop count: 10
 * > Add sampler -> Http method
 * > Add listener -> View Results Tree
 * > Add listener -> Summary report
