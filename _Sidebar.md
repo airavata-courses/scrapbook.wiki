@@ -15,10 +15,10 @@
    * [Get Images](https://github.com/airavata-courses/scrapbook/wiki/Get-Images)
 
 * [Spike Testing](https://github.com/airavata-courses/scrapbook/wiki/Spike-Testing)
-   * [Landing Page]
-   * [Login]
-   * [Get Albums]
-   * [Get Images]
+   * [Landing Page](https://github.com/airavata-courses/scrapbook/wiki/LandingPage)
+   * [Login](https://github.com/airavata-courses/scrapbook/wiki/Login-API)
+   * [Get Albums](https://github.com/airavata-courses/scrapbook/wiki/GetAlbums)
+   * [Get Images](https://github.com/airavata-courses/scrapbook/wiki/GetImages)
 
 #### [Project 5](https://github.com/airavata-courses/scrapbook/wiki/Project-5)
 
