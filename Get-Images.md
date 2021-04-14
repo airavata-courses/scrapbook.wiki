@@ -43,4 +43,4 @@ Latencies over Time
 
 Latencies vs Requests 
 
-https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/flotLatenciesVsRequest.png
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/flotLatenciesVsRequest.png)
