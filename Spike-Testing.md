@@ -1,4 +1,4 @@
-We have performed load testing using Jmeter using 3 service replicas and 5 service replicas on the following functions: 
+We have performed spike testing using Jmeter using 3 service replicas and 5 service replicas on the following functions: 
 
 * Landing Page
 * Login
