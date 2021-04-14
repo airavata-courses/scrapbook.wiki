@@ -31,4 +31,4 @@ Graph
 
 Summary
 
-![]()
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/loadtesting/album_10000-summary.png)
