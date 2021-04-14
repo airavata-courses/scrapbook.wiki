@@ -13,10 +13,10 @@ Services Used:
 
 Graph
 
-![ui load test](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/ui-10000.png)
+![ui load test](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/loadtesting/ui-10000.png)
 
 Summary
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/ui-10000-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/loadtesting/ui-10000-summary.png)
 
 ##### Login
 Services Used:
@@ -27,11 +27,11 @@ Services Used:
 
 Graph
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/login-10000-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/loadtesting/login-10000-summary.png)
 
 Summary
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/login-10000.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/loadtesting/login-10000.png)
 
 
 ##### Get Albums
@@ -44,11 +44,11 @@ Services Used
 
 Graph
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/album_10000-graph.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/loadtesting/album_10000-graph.png)
 
 Summary
 
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/album_10000-summary.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%203%20rep/loadtesting/album_10000-summary.png)
 
 ##### Get Images
 
