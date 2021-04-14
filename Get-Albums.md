@@ -40,3 +40,7 @@ Response Time Overview
 Latencies vs Request
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/loadtesting/flotLatenciesVsRequest.png)
+
+Throughput over time
+
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/album%20-%205%20rep/loadtesting/flotBytesThroughputOverTime.png)
