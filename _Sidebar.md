@@ -7,10 +7,19 @@
 #### [Project 3](https://github.com/airavata-courses/scrapbook/wiki/Project-3)
 
 #### [Project 4](https://github.com/airavata-courses/scrapbook/wiki/Project-4)
-* [Load Testing](https://github.com/airavata-courses/scrapbook/wiki/Load-Testing)
+*[Load Testing](https://github.com/airavata-courses/scrapbook/wiki/Load-Testing)
+>   [Landing Page]
+>   [Login]
+>   [Get Albums]
+>   [Get Images]
 * [Spike Testing](https://github.com/airavata-courses/scrapbook/wiki/Spike-Testing)
+  > [Landing Page]
+>   [Login]
+>   [Get Albums]
+>   [Get Images]
 
 #### [Project 5](https://github.com/airavata-courses/scrapbook/wiki/Project-5)
+
 
 ***
 
