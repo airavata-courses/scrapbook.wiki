@@ -22,7 +22,7 @@ GUI Mode
 
 Non GUI Mode
 
-* > ./jmeter.sh -n -t <jmx file created with GUI mode> -l <Test file name>.jtl -e -o <Test folder>
-* > Once execution is complete, <Test folder> and <Test file name>.jtl are created in bin
-* > Open index.html under <Test folder> to view results and dashboard created by Jmeter
+* > ./jmeter.sh -n -t <<jmx file created with GUI mode>> -l <<Test file name>>.jtl -e -o <<Test folder>>
+* > Once execution is complete, <<Test folder>> and <<Test file name>>.jtl are created in bin
+* > Open index.html under <<Test folder>> to view results and dashboard created by Jmeter
 
