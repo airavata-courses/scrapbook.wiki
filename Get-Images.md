@@ -40,3 +40,7 @@ Summary
 Latencies over Time
 
 ![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/flotLatenciesOverTime.png)
+
+Latencies vs Requests 
+
+https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/images%20-%205%20rep/loadtesting/flotLatenciesVsRequest.png
