@@ -1,1 +1,16 @@
-> Summary of project 4
+Through load, fault tolerance and spike testing, we could qualitatively define our system limits and behavior towards a large number of users. Below are a few pointers that sum up our testing.
+
+#### Improved Architecture
+
+We had to make a few tweaks to our architecture and then redeploy. We were using 2 cloud services namely,
+- redis cloud
+- mongo atlas
+
+to handle our persistent storage. These cloud services have various restrictions that hindered our system's abilities. For example, the throughput and error rates for logging in was about 10req/s and 90% respectively due to the fact that redis cloud rate limits requests. Redis cloud only allows 30 requests per second which is why the cloud would throw an error, bringing down the login. 
+
+We solved this by spinning up a VM on Jetstream for Redis as well as MongoDB. So essentially, our full application is not on Jetstream apart from the ones that use the Google API. This significantly improved the throughput and reduced the error rate.
+
+#### Better performance for more replicas
+
+Through the load tests, we observed the performance (throughput) was much better when testing with services with 5 replicas than that with 3. Having that said, for all the tested function we had an average of 50+ requests per second for 3 and 5 replicas.
+
