@@ -11,7 +11,7 @@ We have performed load testing using Jmeter using 3 service replicas and 5 servi
 
 #### 2.1 GUI Mode
 
-   ```$ ./jmeter.sh ```
+   Run ```$ ./jmeter.sh ```
 
    Steps to create a test:
 
