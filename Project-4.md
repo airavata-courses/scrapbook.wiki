@@ -26,7 +26,9 @@ We had to make a few tweaks to our architecture and then redeploy. We were using
 
 to handle our persistent storage. These cloud services have various restrictions that hindered our system's abilities. For example, the throughput and error rates for logging in was about 10req/s and 90% respectively due to the fact that redis cloud rate limits requests. Redis cloud only allows 30 requests per second which is why the cloud would throw an error, bringing down the login. 
 
-We solved this by spinning up a VM on Jetstream for Redis as well as MongoDB. So essentially, our full application is not on Jetstream apart from the ones that use the Google API. This significantly improved the throughput and reduced the error rate.
+We solved this by spinning up a VM on Jetstream for Redis as well as MongoDB. So essentially, our full application is not on Jetstream apart from the ones that use the Google API. This significantly improved the throughput and reduced the error rate. This is our updated architecture diagram:
+
+![update architecture diagram](https://user-images.githubusercontent.com/22999894/114771923-2a1b5e00-9d3b-11eb-9973-b539adc96450.png)
 
 ### Better performance for more replicas
 
