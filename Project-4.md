@@ -47,3 +47,4 @@ Through the load tests, we observed the performance (throughput) was much better
 
 Through the testing we feel that our system is fairly fault tolerant. We manually killed instances on our kubernetes cluster to test out how our system react to failed pods. The errors fora brief moment (a few second) spiked but Kubernetes was able pull up new instances immediately. 
 
+![](https://raw.githubusercontent.com/airavata-courses/scrapbook/jmeter/assets/jmeter_tests/fault-results.png)
