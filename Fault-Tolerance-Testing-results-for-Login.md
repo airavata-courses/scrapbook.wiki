@@ -23,7 +23,11 @@ We have used **5** service replicas for Test 2 and varied the number of requests
 ##### User Interface
 
 Services Used:
-- UI 
+- Gateway
+- User
+- Session
+- Authentication
+
 
 Graph
 
