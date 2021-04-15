@@ -8,10 +8,10 @@ We have used **3** service replicas for Test 1 and varied the number of requests
 
 Graph
 
-![ui load test](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/loadtesting/ui-10000.png)
+![ui load test](https://raw.githubusercontent.com/airavata-courses/scrapbook/jmeter/assets/jmeter_tests/ui%20-%203%20rep/ui_10000_fault-graph.png)
 
 Summary
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/loadtesting/ui-10000-summary.png)
+![](https://raw.githubusercontent.com/airavata-courses/scrapbook/jmeter/assets/jmeter_tests/ui%20-%203%20rep/ui_10000_fault-summary.png)
 
 
 # Test 2 -> 5 service replicas
@@ -27,7 +27,7 @@ Services Used:
 
 Graph
 
-![ui load test](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%205%20rep/loadtesting/ui_10000-graph.png)
+![ui load test](https://raw.githubusercontent.com/airavata-courses/scrapbook/jmeter/assets/jmeter_tests/ui%20-%205%20rep/ui_10000_fault-graph.png)
 
 Summary
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%205%20rep/loadtesting/ui_10000-summary.png)
+![UI fault test](https://raw.githubusercontent.com/airavata-courses/scrapbook/jmeter/assets/jmeter_tests/ui%20-%205%20rep/ui_10000_fault-summary.png)
