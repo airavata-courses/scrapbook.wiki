@@ -34,7 +34,7 @@ We solved this by spinning up a VM on Jetstream for Redis as well as MongoDB. So
 
 Through the load tests, we observed the performance (throughput) was much better when testing with services with 5 replicas than that with 3. Having that said, for all the tested function we had an average of 50+ requests per second for 3 and 5 replicas. Below are a few graphs that compare the stress test for 3 and 5 replicas by comparing the throughput and error rates.
 
-![results - load test](https://raw.githubusercontent.com/airavata-courses/scrapbook/jmeter/assets/jmeter_tests/load%20test%20comparison.png)
+![results - load test](https://raw.githubusercontent.com/airavata-courses/scrapbook/jmeter/assets/jmeter_tests/load_test_comp.png)
 
 
 
