@@ -1,0 +1,1 @@
+During this test, we had 10000 users, but we manually killed pods in the kubernetes cluster. 
