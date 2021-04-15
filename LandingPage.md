@@ -8,10 +8,10 @@ We have used **3** service replicas for Test 1 and varied the number of requests
 
 Graph
 
-![ui load test]()
+![ui load test](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/spiketsting/ui_10000_spike-graph.png)
 
 Summary
-![]()
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/ui%20-%203%20rep/spiketsting/ui_10000_spike-summary.png)
 
 
 # Test 2 -> 5 service replicas
