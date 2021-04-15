@@ -11,7 +11,7 @@ Graph
 ![ui load test](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/spiketesting/login_100000_spike_graph.png)
 
 Summary
-![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/spiketesting/login_100000_spike_graph.png)
+![](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/login%20-%203%20rep/spiketesting/login_100000_spike-summary.png)
 
 
 # Test 2 -> 5 service replicas
