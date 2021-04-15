@@ -35,8 +35,8 @@ Services Used:
 
 Graph
 
-![]()
+![](https://raw.githubusercontent.com/airavata-courses/scrapbook/jmeter/assets/jmeter_tests/login%20-%205%20rep/login_10000-graph.png)
 
 Summary
 
-![]()
+![](https://raw.githubusercontent.com/airavata-courses/scrapbook/jmeter/assets/jmeter_tests/login%20-%205%20rep/login_10000-summary.png)
