@@ -14,7 +14,7 @@ Through load, fault tolerance and spike testing, we could qualitatively define o
    * [Landing Page](https://github.com/airavata-courses/scrapbook/wiki/Fault-Tolerance-Testing-results-for-Landing-Page)
    * [Login](https://github.com/airavata-courses/scrapbook/wiki/Fault-Tolerance-Testing-results-for-Login)
    * [Get Albums](https://github.com/airavata-courses/scrapbook/wiki/Fault-Tolerance-Testing-results-for-Get-Albums)
-   * [Get Images](https://github.com/airavata-courses/scrapbook/wiki/Get-Images)
+   * [Get Images](https://github.com/airavata-courses/scrapbook/wiki/Fault-Tolerance-Testing-results-for-Get-Images)
 
 * [Spike Testing](https://github.com/airavata-courses/scrapbook/wiki/Spike-Testing)
    * [Landing Page](https://github.com/airavata-courses/scrapbook/wiki/LandingPage)
