@@ -20,7 +20,7 @@ Through load, fault tolerance and spike testing, we could qualitatively define o
 
 ### Updated Architecture
 
-We had to make a few tweaks to our architecture and then redeploy. Previously, we were using 2 cloud services namely,
+We had to make a few tweaks to our architecture and then redeploy. Previously, we were using free tier of 2 cloud services namely,
 - redis cloud
 - mongo atlas
 
