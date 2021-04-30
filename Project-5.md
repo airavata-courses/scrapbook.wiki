@@ -5,3 +5,5 @@ For this project, we scaled the infrastructure to handle user requests even if t
 ### Infrastructure
 
 This is an overview of the infrastructure
+
+![infra](https://github.com/airavata-courses/scrapbook/blob/assets/assets/infra.png)
