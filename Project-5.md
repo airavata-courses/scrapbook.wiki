@@ -28,7 +28,7 @@ The main takeaways that we were able to observe were:-
 
 Although Istio had a more exhaustive feature set, we decided to go with Linkerd cause we felt it was more beginner-friendly.
 
-To access the live dashboards as well as the Linkerd UI, you can visit HTTP://dashboard.scrapbook.rocks
+To access the live dashboards as well as the Linkerd UI, you can visit HTTP://dashboard.scrapbook.rocks UserID and Password to login is mentioned in the submission document.
 
 ![Linkerd UI](https://raw.githubusercontent.com/airavata-courses/scrapbook/assets/assets/linkerd_ui.png)
 
