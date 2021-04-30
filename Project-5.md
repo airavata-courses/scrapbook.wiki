@@ -102,4 +102,6 @@ This script ssh's into the haproxy VM, copies the new config file and restarts t
 
 To test the application, we set all the services' replicas to 0 using [this](https://github.com/airavata-courses/scrapbook/blob/main/scale.sh) script that we created. This would simulate a scenario where the IU servers were down. We then ran a few JMeter tests to see how our system was performing.
 
-> few graphs here
+Landing page
+![Landing page graph](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/ui%20-%203%20rep/ui-10000.png)
+![Landing page summary](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/ui%20-%203%20rep/ui-10000-summary.png)
