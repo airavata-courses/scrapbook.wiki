@@ -11,10 +11,15 @@ This is an overview of the infrastructure
 ### Explored Options
 
 #### Linkerd & Istio:
+
+We wanted to try both the popular options for service meshes. So since we already had two environments, we thought it would be a good experiment to set up Linkerd on prod and Istio on staging. 
+
+The main takeaways that we were able to observe were:-
+
 - Advantages:
-   - Observability - Grafana and other Dashboards
-   - Having tools like Prometheus built in.
-   - Resiliency
+   - Both of the service mesh tools provide good tools for monitoring - Grafana and other Dashboards
+   - Having tools like Prometheus built in, which complement the provided dashboards.
+   - Resiliency 
    - Service Level Traffic Control
 - Disadvantages:
    - Additional level of complexity
