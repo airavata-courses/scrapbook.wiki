@@ -39,6 +39,52 @@ We are doing Blue-Green deployments on two levels:-
 - Website/Cluster level using HaProxy (explained below)
 - Using Linkerd on service level. For this, we use a ```TrafficSplit``` spec.
 
+First, we made sure Linkerd is running on both the IU prod and TACC prod.
+
+Created a new deployment named ```sb-session-v2```, with labels: app: ```sb-session```, version: ```v2```
+
+```
+    kind: TrafficSplit
+    metadata:
+      name: blue-green-session
+    spec:
+      service: sb-session
+      backends:
+      - service: sb-session-v2
+        weight: 100
+      - service: sb-session-v1
+        weight: 900
+```
+
+Here in the above example, we are traffic splitting 10% to the new v2 version of the session service and 90% of the traffic is still routed to the v1 version.
+
+These metrics can then be monitored in Grafana and then the user would get to decide if he/she wants to route all the traffic to that particular service. In that case: 
+
+```
+kind: TrafficSplit
+metadata:
+  name: sb-session
+spec:
+  service: sb-session
+  backends:
+  - service: sb-session-v2
+    weight: 1
+```
+
+In the case that the user wants to roll back using the below ```TrafficSplit``` spec:
+
+```
+kind: TrafficSplit
+metadata:
+  name: sb-session
+spec:
+  service: sb-session
+  backends:
+  - service: sb-session-v1
+    weight: 1
+```
+
+
 ### HAProxy
 
 > Details about how it was implemented
