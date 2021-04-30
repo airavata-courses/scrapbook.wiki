@@ -7,3 +7,13 @@ For this project, we scaled the infrastructure to handle user requests even if t
 This is an overview of the infrastructure
 
 ![infra](https://github.com/airavata-courses/scrapbook/blob/assets/assets/infra.png)
+
+### Explored Options
+
+
+### HAProxy
+
+
+### Testing
+
+To test the application, we set all the services' replicas to 0 using [this](https://github.com/airavata-courses/scrapbook/blob/main/scale.sh) script that we created. This would simulate a scenario where the IU servers were down. We then ran a few JMeter tests to see how our system was performing.
