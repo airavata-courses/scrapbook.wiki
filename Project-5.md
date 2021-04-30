@@ -87,8 +87,8 @@ spec:
 
 ### HAProxy
 
-We also decided to have an external load balancer, which would increase the security and stability of our system. We decided to go with HaProxy as it a widely used open-source ELB server. Using this, as mentioned above, we can do blue-green deployments on cluster level traffic. 
-It has nice options configure:
+We also decided to have an external load balancer, which would increase the security and stability of our system. We decided to go with HaProxy as it is a widely used open-source ELB server. Using this, as mentioned above, we can do blue-green deployments on cluster level traffic. 
+It has nice options to configure:
 
 - Active-Passive: where requests are routed TACC server if and only if IU is down.
 - Round Robin: it is split 50-50 to have a balanced load.
@@ -96,7 +96,7 @@ It has nice options configure:
 - Green Only: all requests are routed to the TACC cluster.
 
 Scripts are all located in the ```haproxy``` branch. Using this we can adjust the traffic setting from our IU prod. The haproxy server SSH keys have been added to the IU prod VM. 
-This script ssh's into the haproxy VM copies the new config file and restarts the haproxy server. 
+This script ssh's into the haproxy VM, copies the new config file and restarts the haproxy server. 
 
 ### Testing
 
