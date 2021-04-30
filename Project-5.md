@@ -34,6 +34,11 @@ To access the live dashboards as well as the Linkerd UI, you can visit HTTP://da
 
 ![grafana](https://raw.githubusercontent.com/airavata-courses/scrapbook/assets/assets/grafana_sb-ui.png)
 
+We are doing Blue-Green deployments on two levels:- 
+
+- Website/Cluster level using HaProxy (explained below)
+- Using Linkerd on service level. For this, we use a ```TrafficSplit``` spec.
+
 ### HAProxy
 
 > Details about how it was implemented
