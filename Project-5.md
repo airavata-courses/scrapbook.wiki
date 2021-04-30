@@ -26,6 +26,14 @@ The main takeaways that we were able to observe were:-
    - Difficulty in debugging
    - Istio - difficult to set up
 
+Although Istio had a more exhaustive feature set, we decided to go with Linkerd cause we felt it was more beginner-friendly.
+
+To access the live dashboards as well as the Linkerd UI, you can visit HTTP://dashboard.scrapbook.rocks
+
+![Linkerd UI](https://raw.githubusercontent.com/airavata-courses/scrapbook/assets/assets/linkerd_ui.png)
+
+![grafana](https://raw.githubusercontent.com/airavata-courses/scrapbook/assets/assets/grafana_sb-ui.png)
+
 ### HAProxy
 
 > Details about how it was implemented
