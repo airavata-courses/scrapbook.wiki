@@ -10,9 +10,20 @@ This is an overview of the infrastructure
 
 ### Explored Options
 
+#### Linkerd & Istio:
+- Advantages:
+   - Observability - Grafana and other Dashboards
+   - Having tools like Prometheus built in.
+   - Resiliency
+   - Service Level Traffic Control
+- Disadvantages:
+   - Additional level of complexity
+   - Difficulty in debugging
+   - Istio - difficult to set up
 
 ### HAProxy
 
+> Details about how it was implementd
 
 ### Testing
 
