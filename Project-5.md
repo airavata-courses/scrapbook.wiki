@@ -90,8 +90,8 @@ spec:
 We also decided to have an external load balancer, which would increase the security and stability of our system. We decided to go with HaProxy as it a widely used open-source ELB server. Using this, as mentioned above, we can do blue-green deployments on cluster level traffic. 
 It has nice options configure:
 
-- Active-Passive: where requests are routed TACC server IF AND ONLY IF IU is down.
-- Round Robin: It is split 50-50 to have a balanced load.
+- Active-Passive: where requests are routed TACC server if and only if IU is down.
+- Round Robin: it is split 50-50 to have a balanced load.
 - Blue Only: all requests are routed to the IU cluster.
 - Green Only: all requests are routed to the TACC cluster.
 
