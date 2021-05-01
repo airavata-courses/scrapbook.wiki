@@ -109,3 +109,7 @@ Landing page
 Login
 ![Login graph](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/login%20-%203%20rep/graph.png)
 ![Login summary](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/login%20-%203%20rep/summary.png)
+
+Albums
+![Getalbums](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/albums/getalbums-graph.png)
+![Getalbums summary](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/albums/getalbums-summary.png)
