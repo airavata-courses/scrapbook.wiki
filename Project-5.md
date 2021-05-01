@@ -105,3 +105,7 @@ To test the application, we set all the services' replicas to 0 using [this](htt
 Landing page
 ![Landing page graph](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/ui%20-%203%20rep/ui-10000.png)
 ![Landing page summary](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/ui%20-%203%20rep/ui-10000-summary.png)
+
+Login
+![Login graph](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/login%20-%203%20rep/graph.png)
+![Login summary](https://github.com/airavata-courses/scrapbook/blob/jmeter/assets/jmeter_tests/tacc/login%20-%203%20rep/summary.png)
